@@ -1,3 +1,5 @@
+When reporting bugs check the [known issues page](known_issues.md) first. Then if your issue has not already been reported, [report it here](https://github.com/RS3-Dev/BankCleaner/issues).
+
 # Bank Cleaner
 
 Bank Cleaner helps you find bank items that may belong in other storage, or that another service may let you reclaim later. It **lists candidates**; it does not automatically store, destroy, or reclaim anything.
