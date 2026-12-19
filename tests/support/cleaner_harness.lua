@@ -80,7 +80,15 @@ function Harness.new(name, options)
         Mouse = Mouse, MiniMenuActionType = MiniMenuActionType,
         Player = { IsAvailable = function() return true end }, GameState = { GAME = 30 },
         log = function() end }
-    local databases = {}
+    if options.http then
+        globals.PluginPermissions = { httpAccess = 1 }
+        globals.Plugin = { urls = { tabs = "raw", blobs = "api" }, HasPermission = function() return true end }
+        globals.HTTPRequest = options.http
+    end
+    local databases = { bankcleaner = {} }
+    if not options.emptyCache then
+        require("tests/support/tab_cache").load(databases.bankcleaner)
+    end
     local host = Loader.new(globals, { exports = { prettyui = prettyui }, databases = databases,
         separateGlobals = options.separateGlobals, cloneExports = options.cloneExports,
         recordEvents = true })

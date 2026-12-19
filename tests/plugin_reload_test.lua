@@ -46,7 +46,7 @@ for _, subscription in ipairs(h.host:SubscriptionsOf("bankcleaner")) do
 end
 -- Only Bank Cleaner's own modules are in its cache
 for moduleName in pairs(cleaner.env.package.loaded) do
-    assert(string.sub(moduleName, 1, 22) == "resources/", moduleName .. " is not a Bank Cleaner module")
+    assert(moduleName == "app" or moduleName:match("^resources/"), moduleName .. " is not a Bank Cleaner module")
 end
 
 -- A late Core connects through the dependency update
@@ -60,7 +60,7 @@ h:Tick(4)
 -- Its icon is the only one, so the bank opens on its column
 assert(app.sidebar ~= nil and not app:IsBusy() and string.find(app.foldersSignature, "metal_bank=1", 1, true))
 -- Opening the bank and the Cleanup tab saves nothing
-assert(next(h.databases.bankcleaner or {}) == nil)
+for key in pairs(h.databases.bankcleaner) do assert(key:match("^cleaner%.tabs%.v1")) end
 
 -- Core reported unloaded and loaded again: dispose, then register
 local disposed = app.ext

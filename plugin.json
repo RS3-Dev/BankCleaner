@@ -6,7 +6,11 @@
     "prettyui": 6398181,
     "bankcore": 6464293
   },
-  "requiredPermissions": [],
+  "urls": {
+    "tabs": "https://raw.githubusercontent.com",
+    "blobs": "https://api.github.com"
+  },
+  "requiredPermissions": ["httpAccess"],
   "optionalPermissions": [],
   "contactEmailAddress": "plugins@rs3.dev",
   "optionalDependencies": {}

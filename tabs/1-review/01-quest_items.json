@@ -1,0 +1,3416 @@
+{
+  "id": "quest_items",
+  "label": "Quest Items",
+  "icon": "SKILLCAPE_QP",
+  "rule": "quest_items",
+  "items": {
+    "ACS_PIRATE_SPELL_SHEET": [
+      "CLOCKWORK_SYRINGE"
+    ],
+    "ACS_POH_DELIVERY_NOTE": [
+      "CLOCKWORK_SYRINGE"
+    ],
+    "ACS_SATURDAY_NIGHT_SPECIAL_LOCKED": [
+      "CLOCKWORK_SYRINGE"
+    ],
+    "ACS_SATURDAY_NIGHT_SPECIAL_OPEN": [
+      "CLOCKWORK_SYRINGE"
+    ],
+    "ACS_SATURDAY_NIGHT_SPECIAL_UNLOCKED": [
+      "CLOCKWORK_SYRINGE"
+    ],
+    "ACS_ZOMBIE_HEAD_DEFAULT": [
+      "CLOCKWORK_SYRINGE"
+    ],
+    "AMMONIUM_NITRATE": [
+      "DIG_SITE"
+    ],
+    "APMEKEN_ALI_GOODS": [
+      "DO_NO_EVIL"
+    ],
+    "APMEKEN_BARREL_OF_MONKEYS": [
+      "DO_NO_EVIL"
+    ],
+    "APMEKEN_ECONOMY_FOR_DUMMIES": [
+      "DO_NO_EVIL"
+    ],
+    "APMEKEN_GREEN_BANANA": [
+      "DO_NO_EVIL"
+    ],
+    "APMEKEN_KNIFE": [
+      "DO_NO_EVIL"
+    ],
+    "APMEKEN_METAL_CRATE": [
+      "DO_NO_EVIL"
+    ],
+    "ARCENIA_ROOT": [
+      "DIG_SITE"
+    ],
+    "ARCH_BOOTS_OF_FLIGHT": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_BUCKLER_ACADEMIC": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_BUCKLER_ARTISAN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_BUCKLER_CREATIVE": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_BUCKLER_MARTIAL": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_DOMINION_MEDAL_GOLD": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_EVERLIGHT_ICYENE_REMAINS": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_EVERLIGHT_MOSAIC_PIECE": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_MQ_CIRCLE_CANDLE": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_MQ_CIRCLE_CHALK": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_AQUARIUS": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_ARIES": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_CANCER": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_CAPRICORN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_GEMINI": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_LEO": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_LIBRA": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_PISCES": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_SAGITTARIUS": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_SCORPIO": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_TAURUS": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_INFERNALSOURCE_ZODIAC_COIN_VIRGO": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_KHARIDET_ACCESS_SEAL": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_KHARIDET_MQ_BOOK_TRINDINE": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_KHARIDET_MQ_DEMON_SOUL": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_KHARIDET_MQ_PRISON_DIAL": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_KHARIDET_MQ_VAULT_ENGRAMMETER": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_KHARIDET_MQ_VAULT_ENGRAMMETER_DEPLETED": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_ORTHEN_MQ_OUTPOST_PYLON_RECORDING_DEVICE": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_ORTHEN_YELLOW_SALAMANDER": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_RELIC_ABSTRUSE_GEM": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_ABYSSAL_GATESTONE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_ANDVARANAUT": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_ARIADNES_DIADEM": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_AURELIUS_MASK": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_ABYSSAL_THREAD": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_CAVE_PAINTING_GREEN": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_CAVE_PAINTING_RED": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_CHAOTIC_GATESTONE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_ELDER_BLADE_SHARD": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_GOLEM_FRAMEWORK": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_HAND_OF_GLORY_BANDOS": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_HAND_OF_GLORY_SARADOMIN": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_HAND_OF_GLORY_ZAMORAK": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_HAND_OF_GLORY_ZAROS": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_HELM_OF_TERROR_1": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_HELM_OF_TERROR_2": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_KOSCHEIS_NEEDLE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_LOCK_OF_HAIR": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_MOONSHROOM_SPORES": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_SEED_OF_THE_CHARYOU_TREE_INACTIVE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_SKEKA_FLASK": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_SKEKA_FLASK_FRUIT": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_SKEKA_FLASK_HERB": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_SKEKA_FLASK_WATER": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_COMPONENT_SKEKA_TABLET": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_DHAROKS_MEMENTO": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_EVIL_BOBS_CATSPAW": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_EXPERIMENTAL_AETHER_REACTOR": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_EYE_OF_HET": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_GOBLIN_WARPAINTS": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_HAND_OF_GLORY_DWARVES": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_HAND_OF_GLORY_FORTUNE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_HAND_OF_GLORY_LUCK": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_HAND_OF_GLORY_WEALTH": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_HELM_OF_TERROR": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_HOWLS_THINKING_CAP": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_KALADANDA": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_KOSCHEIS_EGG": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_MEMORY_BRANCH": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_MORTAL_CUP": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_NECTAR_CUP": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_OOGLOG_WELLSPRING": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_PASTKEEPERS_TAPESTRY": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_PETASOS": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_QUEEN_MABS_MOONSTONE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_RINGS_OF_RAZULEI": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_RING_OF_SOLOMON": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_SEAL_OF_THE_PRAEFECTUS_PRAETORIO": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_SEED_OF_THE_CHARYOU_TREE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_SOMA": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_SUBTLE_BLADE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RELIC_THREADS_OF_FATE": [
+      "ARCH_MONOLITH"
+    ],
+    "ARCH_RESTORATION_KHARIDET_ACCESS_SEAL_DAMAGED": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_RESTORATION_WINGSUIT_V1_DAMAGED": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_DROGOKISHUUN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_EKELESHUUN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_GARAGORSHUUN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_HOROGOTHGAR": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_HUZAMOGAARB": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_IDITHUUN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_NAROGOSHUUN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_REKESHUUN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_SARAGORGAK": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_THOROBSHUUN": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WARFORGE_MQ_KEY_YURKOLGOKH": [
+      "ARCH_MYSTERY"
+    ],
+    "ARCH_WINGSUIT_V1": [
+      "ARCH_MYSTERY"
+    ],
+    "ARIANE1_BASEMENT_KEY": [
+      "ARIANE1"
+    ],
+    "ARIANE1_MAGIC_MUSIC_BOOK": [
+      "ARIANE1"
+    ],
+    "ARIANE1_WATER_SPELLS_BOOK": [
+      "ARIANE1"
+    ],
+    "ARIANE2_DIARY": [
+      "ARIANE2"
+    ],
+    "ARIANE2_DOCUMENT_FRAGMENT_1": [
+      "ARIANE2"
+    ],
+    "ARIANE2_DOCUMENT_FRAGMENT_2": [
+      "ARIANE2"
+    ],
+    "ARIANE2_DOCUMENT_FRAGMENT_3": [
+      "ARIANE2"
+    ],
+    "ARIANE2_DOCUMENT_FRAGMENT_4": [
+      "ARIANE2"
+    ],
+    "ARIANE2_DOCUMENT_FRAGMENT_5": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_AIR": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_AIR_EMPTY": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_CHAOS": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_CHAOS_EMPTY": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_COSMIC": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_COSMIC_EMPTY": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_EARTH": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_EARTH_EMPTY": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_FIRE": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_FIRE_EMPTY": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_LAW": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_LAW_EMPTY": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_NATURE": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_NATURE_EMPTY": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_WATER": [
+      "ARIANE2"
+    ],
+    "ARIANE2_RUNE_WATER_EMPTY": [
+      "ARIANE2"
+    ],
+    "ARRAVSHIELD1": [
+      "SHIELD_OF_ARRAV"
+    ],
+    "ARRAVSHIELD2": [
+      "SHIELD_OF_ARRAV"
+    ],
+    "ASH1_JOURNAL": [
+      "ASH1"
+    ],
+    "ASH1_NOTE": [
+      "ASH1"
+    ],
+    "ASH1_PIPE": [
+      "ASH1"
+    ],
+    "ASH1_WHEEL": [
+      "ASH1"
+    ],
+    "ASH1_WHEEL_INNER": [
+      "ASH1"
+    ],
+    "ASH1_WHEEL_OUTER": [
+      "ASH1"
+    ],
+    "BALL": [
+      "WITCHS_HOUSE"
+    ],
+    "BLAMISH_OIL": [
+      "HEROES"
+    ],
+    "BLAMISH_SNAIL_SLIME": [
+      "HEROES"
+    ],
+    "CARNI_ARMOUR": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_BONE": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_BOOK": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_DRAGONHEAD1": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_DRAGONHEAD2": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_DRESS": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_LIST": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_MOUSE": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_NECKLACE": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_NETCURTAIN": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_NOTE": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_PAINT": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_POUCH": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_SKULL": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_SPIDER": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_SPIKE": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_SWEETS": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_SWORD": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_TWINE": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_WINE": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_WOLFSKULL": [
+      "CARNILLEAN_RISING"
+    ],
+    "CARNI_WOOD": [
+      "CARNILLEAN_RISING"
+    ],
+    "CLOSET_KEY": [
+      "ERNEST_THE_CHICKEN"
+    ],
+    "CRACKED_SAMPLE": [
+      "DIG_SITE"
+    ],
+    "CRONDIS_DOWSING_ROD": [
+      "CROCODILE_TEARS"
+    ],
+    "CRONDIS_DOWSING_ROD_CHARGED": [
+      "CROCODILE_TEARS"
+    ],
+    "DAVE_ACORN": [
+      "DAVE"
+    ],
+    "DAVE_AIRRUNE": [
+      "DAVE"
+    ],
+    "DAVE_BANDIT_BREW": [
+      "DAVE"
+    ],
+    "DAVE_BROKEN_BROOM": [
+      "DAVE"
+    ],
+    "DAVE_BROKEN_KNIFE": [
+      "DAVE"
+    ],
+    "DAVE_BROKEN_PLATE": [
+      "DAVE"
+    ],
+    "DAVE_BROOM": [
+      "DAVE"
+    ],
+    "DAVE_CHILDLIKE_INNOCENCE": [
+      "DAVE"
+    ],
+    "DAVE_CHOPPED_VEGETABLES": [
+      "DAVE"
+    ],
+    "DAVE_CLEAN_BED": [
+      "DAVE"
+    ],
+    "DAVE_CLEAN_DISHES": [
+      "DAVE"
+    ],
+    "DAVE_COVER_LETTER": [
+      "DAVE"
+    ],
+    "DAVE_DECOY_HELMET": [
+      "DAVE"
+    ],
+    "DAVE_DUVET_SET": [
+      "DAVE"
+    ],
+    "DAVE_DWARF_STOUT": [
+      "DAVE"
+    ],
+    "DAVE_EARTHRUNE": [
+      "DAVE"
+    ],
+    "DAVE_EMPTY_STEW_SATCHEL": [
+      "DAVE"
+    ],
+    "DAVE_FLY_AWAY_ON_BROOMSTICK": [
+      "DAVE"
+    ],
+    "DAVE_GUNPOWDER": [
+      "DAVE"
+    ],
+    "DAVE_HELMET": [
+      "DAVE"
+    ],
+    "DAVE_HELMET_GUNPOWDER": [
+      "DAVE"
+    ],
+    "DAVE_KNIFE": [
+      "DAVE"
+    ],
+    "DAVE_LAWRUNE": [
+      "DAVE"
+    ],
+    "DAVE_LIT_DECOY_HELMET": [
+      "DAVE"
+    ],
+    "DAVE_LOVE_LETTER": [
+      "DAVE"
+    ],
+    "DAVE_MAGICAL_BOOK": [
+      "DAVE"
+    ],
+    "DAVE_MOONLIGHT_MEAD": [
+      "DAVE"
+    ],
+    "DAVE_OLD_CARPET": [
+      "DAVE"
+    ],
+    "DAVE_PLAY_IN_BUBBLES": [
+      "DAVE"
+    ],
+    "DAVE_POCKET_SAND": [
+      "DAVE"
+    ],
+    "DAVE_POLISH": [
+      "DAVE"
+    ],
+    "DAVE_SARADOMIN_BREWLEE": [
+      "DAVE"
+    ],
+    "DAVE_SHANTAY_DIAMOND": [
+      "DAVE"
+    ],
+    "DAVE_SLEEP": [
+      "DAVE"
+    ],
+    "DAVE_SOAP": [
+      "DAVE"
+    ],
+    "DAVE_STEW_SATCHEL": [
+      "DAVE"
+    ],
+    "DAVE_STEW_SATCHEL_WATER": [
+      "DAVE"
+    ],
+    "DAVE_SWEEP_RUG": [
+      "DAVE"
+    ],
+    "DAVE_TOAD": [
+      "DAVE"
+    ],
+    "DAVE_WHITE_ARMOURED_BOOTS": [
+      "DAVE"
+    ],
+    "DAVE_WIZARDS_MIND_BOMB": [
+      "DAVE"
+    ],
+    "DAVE_WKC_NOTE": [
+      "DAVE"
+    ],
+    "DEADLY_HARPOON": [
+      "DEADLIEST_CATCH"
+    ],
+    "DEADLY_HARPOON_PLANS": [
+      "DEADLIEST_CATCH"
+    ],
+    "DEADLY_HEATHER": [
+      "DEADLIEST_CATCH"
+    ],
+    "DEADLY_POTION": [
+      "DEADLIEST_CATCH"
+    ],
+    "DEADLY_SEA_CHART": [
+      "DEADLIEST_CATCH"
+    ],
+    "DEADLY_TEA": [
+      "DEADLIEST_CATCH"
+    ],
+    "DEADLY_TOOTH": [
+      "DEADLIEST_CATCH"
+    ],
+    "DEATH_CLIMBINGBOOTS_QUEST": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_QUEST_SUPPLIES_1": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_QUEST_SUPPLIES_2": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_QUEST_SUPPLIES_3": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_QUEST_SUPPLIES_4": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_QUEST_SUPPLIES_5": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_REWARD_LAMP_MAIN": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_REWARD_LAMP_TIER_1": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_REWARD_LAMP_TIER_2": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_REWARD_LAMP_TIER_3": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_REWARD_LAMP_TIER_4": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_REWARD_LAMP_TIER_5": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_SPIKEDBOOTS": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_SPIKES": [
+      "DEATH_PLATEAU"
+    ],
+    "DEATH_SURVEY": [
+      "DEATH_PLATEAU"
+    ],
+    "DIGCHESTKEY": [
+      "DIG_SITE"
+    ],
+    "DIGCOMPOUND": [
+      "DIG_SITE"
+    ],
+    "DIGEXPERTSCROLL": [
+      "DIG_SITE"
+    ],
+    "DIGPLAINLETTER": [
+      "DIG_SITE"
+    ],
+    "DIGSITEBOOK": [
+      "DIG_SITE"
+    ],
+    "DIGTALISMAN": [
+      "DIG_SITE"
+    ],
+    "DOV_DRAGONKIN_AMULET": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_DRAGONKIN_NOTES": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_JOURNAL": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_KALIBATH_JOURNAL": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_KEY": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_KEY_MOULD": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_LAIR_PUZZLE_KEY": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_MAP_FRAGMENTS": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_MAP_SOLVED": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_PHALAKS_JOURNAL": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_SAKIRTH_JOURNAL": [
+      "HEROS_WELCOME"
+    ],
+    "DOV_STRISATH_JOURNAL": [
+      "HEROS_WELCOME"
+    ],
+    "DRAGON_SLAYER_REWARD_DEFENCE_LAMP": [
+      "DRAGON_SLAYER"
+    ],
+    "DRAGON_SLAYER_REWARD_STRENGTH_LAMP": [
+      "DRAGON_SLAYER"
+    ],
+    "DRUID_LIVING_WATER": [
+      "DRUIDIC_RITUAL"
+    ],
+    "DRUID_POTION": [
+      "DRUIDIC_RITUAL"
+    ],
+    "DRUID_STONE_FISH": [
+      "DRUIDIC_RITUAL"
+    ],
+    "DRUID_STONE_SCALES": [
+      "DRUIDIC_RITUAL"
+    ],
+    "DRUID_WYRMWOOD": [
+      "DRUIDIC_RITUAL"
+    ],
+    "DSLAY_BOOK": [
+      "DEMON_SLAYER"
+    ],
+    "DSLAY_WAND": [
+      "DEMON_SLAYER"
+    ],
+    "DWARF_ROCK_REWARD_DEFENCE_LAMP": [
+      "BETWEEN_A_ROCK"
+    ],
+    "DWARF_ROCK_REWARD_MINING_LAMP": [
+      "BETWEEN_A_ROCK"
+    ],
+    "DWARF_ROCK_REWARD_SMITHING_LAMP": [
+      "BETWEEN_A_ROCK"
+    ],
+    "EGQ_AZZANADRA_EMPTY_OBSERVATION": [
+      "HEART_OF_STONE"
+    ],
+    "EGWD_PRERELEASE_SHARD": [
+      "EGWD_PRERELEASE"
+    ],
+    "ELEM3_SCROLL": [
+      "ELEMENTAL_WORKSHOP_III"
+    ],
+    "ELEM4_ASTRAL_TILE": [
+      "ELEMENTAL_WORKSHOP_IV"
+    ],
+    "ELEM4_CHAOS_BAR": [
+      "ELEMENTAL_WORKSHOP_IV"
+    ],
+    "ELEM4_CHAOS_BOOK": [
+      "ELEMENTAL_WORKSHOP_IV"
+    ],
+    "ELEM4_COSMIC_BAR": [
+      "ELEMENTAL_WORKSHOP_IV"
+    ],
+    "ELEM4_COSMIC_BOOK": [
+      "ELEMENTAL_WORKSHOP_IV"
+    ],
+    "ELEM4_KEYBLADE": [
+      "ELEMENTAL_WORKSHOP_IV"
+    ],
+    "ELEMENTAL_WORKSHOP_BODY_BOOK": [
+      "ELEMENTAL_WORKSHOP_III"
+    ],
+    "ELEM_3_KEY_ELEMENTAL": [
+      "ELEMENTAL_WORKSHOP_III"
+    ],
+    "ELEM_3_KEY_GOLD": [
+      "ELEMENTAL_WORKSHOP_III"
+    ],
+    "ELEM_3_KEY_MOULD": [
+      "ELEMENTAL_WORKSHOP_III"
+    ],
+    "ELEM_3_KEY_SILVER": [
+      "ELEMENTAL_WORKSHOP_III"
+    ],
+    "FISH_FOOD": [
+      "ERNEST_THE_CHICKEN"
+    ],
+    "FT3_DOSSIER": [
+      "FAIRY_TALE_III"
+    ],
+    "FT3_FAIRY_WAND": [
+      "FAIRY_TALE_III"
+    ],
+    "FT3_MANGO_INV": [
+      "FAIRY_TALE_III"
+    ],
+    "FT3_MANGO_WITH_TOOTH": [
+      "FAIRY_TALE_III"
+    ],
+    "FT3_TOOTH_BREEGTH_INV": [
+      "FAIRY_TALE_III"
+    ],
+    "FT3_TOOTH_EXTRACTOR": [
+      "FAIRY_TALE_III"
+    ],
+    "FT3_TOOTH_FAIRY_PET": [
+      "FAIRY_TALE_III"
+    ],
+    "FT3_TOOTH_GROMBLOD_INV": [
+      "FAIRY_TALE_III"
+    ],
+    "FT3_TOOTH_SHREDFLESH_INV": [
+      "FAIRY_TALE_III"
+    ],
+    "GHOSTSKULL": [
+      "RESTLESS_GHOST"
+    ],
+    "GLO3_MINUTE_CRYSTAL_SEED": [
+      "PRISONER_OF_GLOUPHRIE"
+    ],
+    "GLO3_RESEARCH_NOTES": [
+      "PRISONER_OF_GLOUPHRIE"
+    ],
+    "GOEBIE1_POISON": [
+      "GOEBIE1"
+    ],
+    "GOWER_BROCCOLI_ROOT": [
+      "GOWER"
+    ],
+    "GOWER_BROCCOLI_STRING": [
+      "GOWER"
+    ],
+    "GOWER_BRUSSELS_SPROUT": [
+      "GOWER"
+    ],
+    "GOWER_CABBAGESPEAK_AMULET": [
+      "GOWER"
+    ],
+    "GOWER_CABBAGESPEAK_AMULET_STRUNG": [
+      "GOWER"
+    ],
+    "GOWER_CABBAGESPEAK_AMULET_UNSTRUNG": [
+      "GOWER"
+    ],
+    "GOWER_CABBAGE_COMPANION": [
+      "GOWER"
+    ],
+    "GOWER_CABBAGE_MOUNTING": [
+      "GOWER"
+    ],
+    "GOWER_DISC_OF_RETURNING": [
+      "GOWER"
+    ],
+    "GOWER_LIFE_ALTAR_FRAGMENT_1": [
+      "GOWER"
+    ],
+    "GOWER_LIFE_ALTAR_FRAGMENT_2": [
+      "GOWER"
+    ],
+    "GOWER_LIFE_ALTAR_FRAGMENT_3": [
+      "GOWER"
+    ],
+    "GOWER_LIFE_RUNE": [
+      "GOWER"
+    ],
+    "GOWER_LIFE_RUNE_FLIP": [
+      "GOWER"
+    ],
+    "GOWER_ORANGE": [
+      "GOWER"
+    ],
+    "GOWER_SKULL": [
+      "GOWER"
+    ],
+    "GOWER_SMALL_KEY": [
+      "GOWER"
+    ],
+    "GOWER_TINDERBOX": [
+      "GOWER"
+    ],
+    "GRIM_BEANS": [
+      "GRIM_TALES"
+    ],
+    "GRIM_GOLDEN_GOBLIN": [
+      "GRIM_TALES"
+    ],
+    "GRIM_GRIFFIN_FEATHER": [
+      "GRIM_TALES"
+    ],
+    "GRIM_HELMET": [
+      "GRIM_TALES"
+    ],
+    "GRIM_MUSICSHEET": [
+      "GRIM_TALES"
+    ],
+    "GRIM_PENDANT": [
+      "GRIM_TALES"
+    ],
+    "GRIM_SHRINKING_POTION": [
+      "GRIM_TALES"
+    ],
+    "GRIM_SHRINK_RECIPE": [
+      "GRIM_TALES"
+    ],
+    "GRIM_TURNIP": [
+      "GRIM_TALES"
+    ],
+    "GRIM_WEAR_HELMET": [
+      "GRIM_TALES"
+    ],
+    "GRIM_WITCH_TODOLIST": [
+      "GRIM_TALES"
+    ],
+    "GRIP_KEYS": [
+      "HEROES"
+    ],
+    "HEARTSTEALER_GALA_PLANS": [
+      "HEARTSTEALER"
+    ],
+    "HEARTSTEALER_MASK_DISGUISE": [
+      "HEARTSTEALER"
+    ],
+    "HEARTSTEALER_MASK_DISGUISE_PAIR": [
+      "HEARTSTEALER"
+    ],
+    "HEARTSTEALER_PAPER_AND_CRAYON": [
+      "HEARTSTEALER"
+    ],
+    "HEARTSTEALER_SMOKE_BOMBS": [
+      "HEARTSTEALER"
+    ],
+    "HET_BOOK": [
+      "OUR_MAN_IN_THE_NORTH"
+    ],
+    "HOT_FEATHER": [
+      "HEROES"
+    ],
+    "HOUSE_MYSTERY_MEAT_DROP": [
+      "BROKEN_HOME"
+    ],
+    "HOUSE_REWARD_TOKEN": [
+      "BROKEN_HOME"
+    ],
+    "HOUSE_RING_HIGH": [
+      "BROKEN_HOME"
+    ],
+    "HOUSE_RING_LOW": [
+      "BROKEN_HOME"
+    ],
+    "ICEMT_BABY_ICE_FIEND": [
+      "PERILS_OF_ICE_MOUNTAIN"
+    ],
+    "ICEMT_CRATE": [
+      "PERILS_OF_ICE_MOUNTAIN"
+    ],
+    "ICEMT_KEY": [
+      "PERILS_OF_ICE_MOUNTAIN"
+    ],
+    "ICEMT_LETTER": [
+      "PERILS_OF_ICE_MOUNTAIN"
+    ],
+    "ICEMT_NET": [
+      "PERILS_OF_ICE_MOUNTAIN"
+    ],
+    "ICEMT_PLANS": [
+      "PERILS_OF_ICE_MOUNTAIN"
+    ],
+    "ICEMT_REWARD_LAMP": [
+      "PERILS_OF_ICE_MOUNTAIN"
+    ],
+    "ICEMT_TENT": [
+      "PERILS_OF_ICE_MOUNTAIN"
+    ],
+    "ID_PAPERS": [
+      "HEROES"
+    ],
+    "IMP_BLACK_BEAD": [
+      "IMP_CATCHER"
+    ],
+    "IMP_NOTE": [
+      "IMP_CATCHER"
+    ],
+    "IMP_RED_BEAD": [
+      "IMP_CATCHER"
+    ],
+    "IMP_WHITE_BEAD": [
+      "IMP_CATCHER"
+    ],
+    "IMP_YELLOW_BEAD": [
+      "IMP_CATCHER"
+    ],
+    "INTELLIGENCE_REPORT": [
+      "SHIELD_OF_ARRAV"
+    ],
+    "KNIGHTS_SWORD_REWARD_SMITHING_LAMP": [
+      "KNIGHTS_SWORD"
+    ],
+    "KR_REWARD_DEFENCE_LAMP": [
+      "KINGS_RANSOM"
+    ],
+    "KR_REWARD_MAGIC_LAMP": [
+      "KINGS_RANSOM"
+    ],
+    "LEVEL1CERTIFICATE": [
+      "DIG_SITE"
+    ],
+    "LEVEL2CERTIFICATE": [
+      "DIG_SITE"
+    ],
+    "LEVEL3CERTIFICATE": [
+      "DIG_SITE"
+    ],
+    "LOVE_DUMMY": [
+      "LOVE_STORY"
+    ],
+    "LOVE_LAMP": [
+      "LOVE_STORY"
+    ],
+    "LOVE_RING": [
+      "LOVE_STORY"
+    ],
+    "LOVE_STICK": [
+      "LOVE_STORY"
+    ],
+    "LOVE_TABLET_CHIPPED": [
+      "LOVE_STORY"
+    ],
+    "LOVE_TABLET_COMPLETE": [
+      "LOVE_STORY"
+    ],
+    "LTEP_LETTER": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_MAGGOTY_FLOUR": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_MAGGOTY_PIE_SHELL": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_MANKY_CRAYFISH": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_SEAL": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_SPICES": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_STINKING_POTATO": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_TERRIBLE_PIE_COOKED": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_TERRIBLE_PIE_SPICED": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LTEP_TERRIBLE_PIE_UNCOOKED": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "MAGNET": [
+      "WITCHS_HOUSE"
+    ],
+    "MAH5_BEACON": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_BEACON_FIXED": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_BEACON_PART1": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_BEACON_PART2": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_BEACON_PART3": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_BEACON_PART4": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_BLACK_PILLAR_NOTES": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_BOBS_COLLAR": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_CANOPIC_JAR_LIQUID_HEART": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_CODE_KEY1": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_CODE_KEY2": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_CODE_KEY3": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_COORDINATOR": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_DATHANAS_NOTES": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_KETHSI_KEY": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_NECKLACE": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_STATUE_ARM": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TELEORB1": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TETRAHEDRON1": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TETRAHEDRON2": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TETRAHEDRON3": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TETRAHEDRON4": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TO_ROBERT_NOTE": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TO_YOU_NOTE": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TUNE_BANEORE_SCROLL": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MASTER_THIEF_ARMBAND": [
+      "HEROES"
+    ],
+    "ME3_AMLODD_CHARM": [
+      "PLAGUES_END"
+    ],
+    "ME3_AMLODD_POUCH": [
+      "PLAGUES_END"
+    ],
+    "ME3_ARDOUGNE_FLAG": [
+      "PLAGUES_END"
+    ],
+    "ME3_BRAVEKS_LIST": [
+      "PLAGUES_END"
+    ],
+    "ME3_CLAN_LEADERS_BOOK": [
+      "PLAGUES_END"
+    ],
+    "ME3_HALGRIVES_PROCLAMATION": [
+      "PLAGUES_END"
+    ],
+    "ME3_IESTIN_REPORT": [
+      "PLAGUES_END"
+    ],
+    "ME3_IORWERTH_PLANS": [
+      "PLAGUES_END"
+    ],
+    "ME3_MEILYR_BLUE_MUSHROOM": [
+      "PLAGUES_END"
+    ],
+    "ME3_MEILYR_GROUND_BLUE_MUSHROOM": [
+      "PLAGUES_END"
+    ],
+    "ME3_MEILYR_GROUND_RED_MUSHROOM": [
+      "PLAGUES_END"
+    ],
+    "ME3_MEILYR_POTION_1DOSE": [
+      "PLAGUES_END"
+    ],
+    "ME3_MEILYR_POTION_2DOSE": [
+      "PLAGUES_END"
+    ],
+    "ME3_MEILYR_POTION_3DOSE": [
+      "PLAGUES_END"
+    ],
+    "ME3_MEILYR_POTION_RECIPE": [
+      "PLAGUES_END"
+    ],
+    "ME3_MEILYR_RED_MUSHROOM": [
+      "PLAGUES_END"
+    ],
+    "MINIQUEST_DUEL_ARENA_REMOVAL_EYE_OF_HET_RELIC": [
+      "DUEL_ARENA_REMOVAL_PART1"
+    ],
+    "MINIQUEST_DUEL_ARENA_REMOVAL_INCRIMINATING_NOTES": [
+      "DUEL_ARENA_REMOVAL_PART2"
+    ],
+    "MINIQUEST_OUT2_CLOSURE_BOOKS": [
+      "OUT2"
+    ],
+    "MINIQUEST_OUT2_RELOMIA_NOTE": [
+      "OUT2"
+    ],
+    "MINIQUEST_OUT3_SCARECROW": [
+      "OUT3"
+    ],
+    "MINIQUEST_OUT3_SWORD": [
+      "OUT3"
+    ],
+    "MINIQUEST_OUT3_WAND": [
+      "OUT3"
+    ],
+    "MISC_KEY": [
+      "HEROES"
+    ],
+    "MOB_HOUSE_RING_HIGH": [
+      "BROKEN_HOME"
+    ],
+    "MOTWL_YETI_DUNG": [
+      "MYTHS_OF_THE_WHITE_LANDS"
+    ],
+    "MOTWL_YETI_DUNG_ENCHANTED": [
+      "MYTHS_OF_THE_WHITE_LANDS"
+    ],
+    "MYQ5_VYREWATCH_BOOTS_RIPPED": [
+      "BRANCHES_OF_DARKMEYER"
+    ],
+    "MYQ5_VYREWATCH_HOOD_RIPPED": [
+      "BRANCHES_OF_DARKMEYER"
+    ],
+    "MYQ5_VYREWATCH_LEGS_RIPPED": [
+      "BRANCHES_OF_DARKMEYER"
+    ],
+    "MYQ5_VYREWATCH_TOP_RIPPED": [
+      "BRANCHES_OF_DARKMEYER"
+    ],
+    "MYQ7_BLESSED_SILVTHRIL_DUST": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_BLOOD_ESSENCE_AEGIS": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_BLOOD_ESSENCE_BERSERK": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_BLOOD_ESSENCE_PENANCE": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_BLOOD_ESSENCE_REFLECT": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_BLOOD_ESSENCE_TIRELESS": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_BLOOD_ESSENCE_VAMPYRISM": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_DAEYALT_LETTER": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_EXTREME_GUTHIX_BALANCE": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_HAEMALCHEMY_BOOK": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_IVANDIS_DIARY": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_IVANDIS_PAGES": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_IVANDIS_SCROLL": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_IVANDIS_SCROLL_CASE": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_IVANDIS_SERUM": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_REFINED_DAEYALT": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SILVTHRIL_BAR": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SILVTHRIL_DUST": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_MAGIC": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_MAGIC_AUGMENTED": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_MAGIC_AUGMENTED_UNCHARGED": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_MAGIC_BROKEN": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_MELEE": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_MELEE_AUGMENTED": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_MELEE_AUGMENTED_UNCHARGED": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_MELEE_BROKEN": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_RANGED": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_RANGED_AUGMENTED": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_RANGED_AUGMENTED_UNCHARGED": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUNSPEAR_RANGED_BROKEN": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_SUPER_GUTHIX_BALANCE": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_TEMPLE_BOOK": [
+      "RIVER_OF_BLOOD"
+    ],
+    "MYQ7_WYRD_BLOOD": [
+      "RIVER_OF_BLOOD"
+    ],
+    "NITROGLYCERIN": [
+      "DIG_SITE"
+    ],
+    "NOMEL_CUTSCENE_NOMAD_STAFF": [
+      "NOMADS_ELEGY"
+    ],
+    "NUGGETS": [
+      "DIG_SITE"
+    ],
+    "OILY_FISHING_ROD": [
+      "HEROES"
+    ],
+    "OIL_CAN": [
+      "ERNEST_THE_CHICKEN"
+    ],
+    "OOAK_ANIMATE_ROCK": [
+      "ONE_OF_A_KIND"
+    ],
+    "OOAK_DRAGONKIN_BOOK": [
+      "ONE_OF_A_KIND"
+    ],
+    "OOAK_DRAGONRIDER_BOOK": [
+      "ONE_OF_A_KIND"
+    ],
+    "OPN_CLOTH_FRAGMENT_1": [
+      "ONE_PIERCING_NOTE"
+    ],
+    "OPN_CLOTH_FRAGMENT_2": [
+      "ONE_PIERCING_NOTE"
+    ],
+    "OPN_CLUES_BOOK": [
+      "ONE_PIERCING_NOTE"
+    ],
+    "OPN_HYMN_BOOK": [
+      "ONE_PIERCING_NOTE"
+    ],
+    "OPN_KEY_ANNA": [
+      "ONE_PIERCING_NOTE"
+    ],
+    "OPN_KEY_ELENA": [
+      "ONE_PIERCING_NOTE"
+    ],
+    "OPN_LETTERS": [
+      "ONE_PIERCING_NOTE"
+    ],
+    "OPN_LYRICS_SHEET": [
+      "ONE_PIERCING_NOTE"
+    ],
+    "OWEN1_CABBAGE": [
+      "OWEN1"
+    ],
+    "OWEN1_CAGEKEY": [
+      "OWEN1"
+    ],
+    "OWEN1_CANDLE": [
+      "OWEN1"
+    ],
+    "OWEN1_CAPTAIN_BLACK_BOOTS": [
+      "OWEN1"
+    ],
+    "OWEN1_CAPTAIN_BLACK_DUMMY": [
+      "OWEN1"
+    ],
+    "OWEN1_CAPTAIN_BLACK_FULL_HELM": [
+      "OWEN1"
+    ],
+    "OWEN1_CAPTAIN_BLACK_GLOVES": [
+      "OWEN1"
+    ],
+    "OWEN1_CAPTAIN_BLACK_PLATEBODY": [
+      "OWEN1"
+    ],
+    "OWEN1_CAPTAIN_BLACK_PLATELEGS": [
+      "OWEN1"
+    ],
+    "OWEN1_CHALK": [
+      "OWEN1"
+    ],
+    "OWEN1_JOURNAL": [
+      "OWEN1"
+    ],
+    "OWEN1_JOURNAL_KEY": [
+      "OWEN1"
+    ],
+    "OWEN1_JOURNAL_LOCKED": [
+      "OWEN1"
+    ],
+    "OWEN1_LETTER": [
+      "OWEN1"
+    ],
+    "OWEN1_NOTE": [
+      "OWEN1"
+    ],
+    "OWEN1_OWEN_FOLLOWER_OBJ": [
+      "OWEN1"
+    ],
+    "OWEN1_SHIELD": [
+      "OWEN1"
+    ],
+    "OWEN1_SKULL": [
+      "OWEN1"
+    ],
+    "OWEN1_SPELLBOOK": [
+      "OWEN1"
+    ],
+    "OWEN1_WAND": [
+      "OWEN1"
+    ],
+    "OZAN1_RANSOM_NOTE": [
+      "OZAN1"
+    ],
+    "OZAN1_SCROLL_FICTION": [
+      "OZAN1"
+    ],
+    "OZAN2_DIAMOND": [
+      "OZAN2"
+    ],
+    "OZAN2_GNOMON": [
+      "OZAN2"
+    ],
+    "OZAN2_WEIGHT": [
+      "OZAN2"
+    ],
+    "OZAN3_IMPERIAL_STOLEN_ITEM": [
+      "OZAN3"
+    ],
+    "OZAN3_MERCHANT_STOLEN_ITEM": [
+      "OZAN3"
+    ],
+    "OZAN3_SAILOR_STOLEN_ITEM": [
+      "OZAN3"
+    ],
+    "OZAN3_SLAVE_STOLEN_ITEM": [
+      "OZAN3"
+    ],
+    "PENG_BTTF_AMULET": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_BONGOS": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_BOOT": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_CABBAGE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COCONUT": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COG": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COOLANT_DE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COOLANT_EN": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COOLANT_FR": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COOLANT_POUCH_DE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COOLANT_POUCH_EN": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COOLANT_POUCH_FR": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COOLANT_POUCH_PT": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COOLANT_PT": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_COWBELL": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_BOOK_PIECE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE1_DE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE1_EN": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE1_FR": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE1_PT": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE2_EN_DE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE2_FR": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE2_PT": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE3_DE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE3_EN_FR": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE3_PT": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE4_EN_DE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE4_FR": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_PIECE4_PT": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_DELOREAN_UNF": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_FLAX_CAPICEITOR": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_GORDON_LIST": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_ICEBOX": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_KILLERWATT_ENERGY": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_LEMON": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_LOCATOR": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_MONKEY_WRENCH": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_PURE_SNOW": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_RODOMATIC": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_RUNE": [
+      "PENG_BTTF"
+    ],
+    "PENG_BTTF_SHOPPING_LIST": [
+      "PENG_BTTF"
+    ],
+    "PENG_POW_BLUEPRINT": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_CIRCUS_PROPS": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_CLOWN_FABRIC": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_CORKSCREW": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_DICE": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_EGG": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_GAMEBOARD": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_GAMEBOARD_FINISHED": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_GAME_SHOP_LIST": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_LYE": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_OLIVE_OIL": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_POPSICLE_TRAY": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_POPSICLE_TRAY_WITHSOAP": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_RANSOM_LETTER": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_ROCK_COSTUME1": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_ROCK_COSTUME2": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_ROCK_HAMMER": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_SHARKTOOTH": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_SOAP": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_SOAP_CARVED": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_SQUID": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_SUGAR_CUBE": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PENG_POW_UNMOULDED_SOAP": [
+      "SOME_LIKE_IT_COLD"
+    ],
+    "PETECANDLESTICK": [
+      "HEROES"
+    ],
+    "PHARAOH_IMPERIAL_SIGNETS": [
+      "PHITE_CLUB"
+    ],
+    "PHARAOH_OZAN_MASK": [
+      "PHITE_CLUB"
+    ],
+    "PHARAOH_OZAN_MASK_BLOODIED": [
+      "PHITE_CLUB"
+    ],
+    "PHARAOH_WORKER_CERTIFICATION": [
+      "PHITE_CLUB"
+    ],
+    "PHOENIX_CROSSBOW": [
+      "SHIELD_OF_ARRAV"
+    ],
+    "PIRATEFINALE_REWARD_CONSUMABLE": [
+      "PIRATEFINALE"
+    ],
+    "PIRATEFINALE_TELEPORT": [
+      "PIRATEFINALE"
+    ],
+    "PIRATEFINALE_ZOMBIEHEAD": [
+      "PIRATEFINALE"
+    ],
+    "PNR_BROKEN_AMULET": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_BRONZE_BAR": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_BRONZE_DAGGER": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_BRONZE_DAGGER_FINISH": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_BRONZE_SWORD": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_BRONZE_SWORD_FINISH": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_CONTAINER": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_COPPER_ORE": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_MAP": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_TIN_ORE": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "PNR_WIZARD_DIARY": [
+      "WHATS_MINE_IS_YOURS"
+    ],
+    "POG_LONGRAMBLE_LOCATION_NOTE": [
+      "VKQ2"
+    ],
+    "POH_DUMMY_OWEN1_CAPTAIN_BLACK_BOOTS": [
+      "OWEN1"
+    ],
+    "POH_DUMMY_OWEN1_CAPTAIN_BLACK_FULL_HELM": [
+      "OWEN1"
+    ],
+    "POH_DUMMY_OWEN1_CAPTAIN_BLACK_GLOVES": [
+      "OWEN1"
+    ],
+    "POH_DUMMY_OWEN1_CAPTAIN_BLACK_PLATEBODY": [
+      "OWEN1"
+    ],
+    "POH_DUMMY_OWEN1_CAPTAIN_BLACK_PLATELEGS": [
+      "OWEN1"
+    ],
+    "POH_DUMMY_OWEN1_SHIELD": [
+      "OWEN1"
+    ],
+    "POISON": [
+      "ERNEST_THE_CHICKEN"
+    ],
+    "POISONED_FISH_FOOD": [
+      "ERNEST_THE_CHICKEN"
+    ],
+    "POSTCHARCOALMIXTURE": [
+      "DIG_SITE"
+    ],
+    "PRECHARCOALMIXTURE": [
+      "DIG_SITE"
+    ],
+    "PRESSURE_GAUGE": [
+      "ERNEST_THE_CHICKEN"
+    ],
+    "Q200_ACNE_POTION": [
+      "Q200_DS"
+    ],
+    "Q200_BEER": [
+      "Q200_DS"
+    ],
+    "Q200_BEER_GLASS": [
+      "Q200_DS"
+    ],
+    "Q200_BLACKARM": [
+      "Q200_SOA"
+    ],
+    "Q200_BLACK_HOOD": [
+      "Q200_DS"
+    ],
+    "Q200_BLACK_LEGS": [
+      "Q200_DS"
+    ],
+    "Q200_BLACK_MUSHROOM": [
+      "Q200_DS"
+    ],
+    "Q200_BLACK_TORSO": [
+      "Q200_DS"
+    ],
+    "Q200_BLUE_DYE": [
+      "Q200_COA"
+    ],
+    "Q200_BOT_HEAD": [
+      "Q200_DOV"
+    ],
+    "Q200_CABBAGE": [
+      "Q200_DS"
+    ],
+    "Q200_CADAVA": [
+      "Q200_DS"
+    ],
+    "Q200_CADAVABERRIES": [
+      "Q200_DS"
+    ],
+    "Q200_CANOPIC_JAR_BERRIES": [
+      "Q200_COA"
+    ],
+    "Q200_CANOPIC_JAR_BERRIES_OIL": [
+      "Q200_COA"
+    ],
+    "Q200_CANOPIC_JAR_BERRIES_OIL_RING": [
+      "Q200_COA"
+    ],
+    "Q200_CANOPIC_JAR_BERRIES_RING": [
+      "Q200_COA"
+    ],
+    "Q200_CANOPIC_JAR_EMPTY": [
+      "Q200_COA"
+    ],
+    "Q200_CANOPIC_JAR_HEART": [
+      "Q200_COA"
+    ],
+    "Q200_CANOPIC_JAR_OIL": [
+      "Q200_COA"
+    ],
+    "Q200_CANOPIC_JAR_OIL_RING": [
+      "Q200_COA"
+    ],
+    "Q200_CANOPIC_JAR_RING": [
+      "Q200_COA"
+    ],
+    "Q200_CROSSBOW": [
+      "Q200_SOA"
+    ],
+    "Q200_CURATOR_KEY": [
+      "Q200_COA"
+    ],
+    "Q200_DARKLIGHT": [
+      "Q200_DS"
+    ],
+    "Q200_DARKLIGHT_ARRAV": [
+      "Q200_COA"
+    ],
+    "Q200_DECODER_STRIPS": [
+      "Q200_DOV"
+    ],
+    "Q200_DELPHINIUM_FLOWER": [
+      "Q200_COA"
+    ],
+    "Q200_DELPHINIUM_SEEDS": [
+      "Q200_COA"
+    ],
+    "Q200_DOG_HAIR": [
+      "Q200_DS"
+    ],
+    "Q200_DWELLBERRIES": [
+      "Q200_COA"
+    ],
+    "Q200_EAST_SHIELDOFARRAV": [
+      "Q200_SOA"
+    ],
+    "Q200_FLIP_COIN": [
+      "Q200"
+    ],
+    "Q200_FORGED_DOCUMENT": [
+      "Q200_SOA"
+    ],
+    "Q200_GRAPPLE": [
+      "Q200_SOA"
+    ],
+    "Q200_HEALING_ORB": [
+      "Q200_COA"
+    ],
+    "Q200_HEART_CODE_KEY": [
+      "Q200_COA"
+    ],
+    "Q200_HEART_NOTES": [
+      "Q200_DOV"
+    ],
+    "Q200_LIMPWURT_ROOT": [
+      "Q200_DS"
+    ],
+    "Q200_LOCKPICK": [
+      "Q200_SOA"
+    ],
+    "Q200_PHOENIX_EGG": [
+      "Q200_SOA"
+    ],
+    "Q200_PRYSIN_KEY": [
+      "Q200_DS"
+    ],
+    "Q200_RED_SPIDERS_EGGS": [
+      "Q200_DS"
+    ],
+    "Q200_ROTTEN_TOMATO": [
+      "Q200_DS"
+    ],
+    "Q200_SACRED_OIL": [
+      "Q200_COA"
+    ],
+    "Q200_SHIELDOFARRAV": [
+      "Q200_SOA"
+    ],
+    "Q200_SHIELDOFARRAV_ARRAV": [
+      "Q200_COA"
+    ],
+    "Q200_SILVERLIGHT": [
+      "Q200_DS"
+    ],
+    "Q200_SILVERLIGHT_DYED": [
+      "Q200_DS"
+    ],
+    "Q200_SOBRIETY_POTION": [
+      "Q200_DS"
+    ],
+    "Q200_SOBRIETY_POTION_IN_BEER_GLASS": [
+      "Q200_DS"
+    ],
+    "Q200_SPIRIT_MEASURE": [
+      "Q200_DS"
+    ],
+    "Q200_STRENGTH1": [
+      "Q200_DS"
+    ],
+    "Q200_STRENGTH2": [
+      "Q200_DS"
+    ],
+    "Q200_STRENGTH3": [
+      "Q200_DS"
+    ],
+    "Q200_STRENGTH4": [
+      "Q200_DS"
+    ],
+    "Q200_VAULT_KEY": [
+      "Q200_COA"
+    ],
+    "Q200_VIAL_MIST_ORANGE": [
+      "Q200_COA"
+    ],
+    "Q200_VIAL_MIST_PURPLE": [
+      "Q200_COA"
+    ],
+    "Q200_VIAL_MIST_RED": [
+      "Q200_DOV"
+    ],
+    "Q200_VIAL_OF_BLOOD": [
+      "Q200_DS"
+    ],
+    "Q200_WEST_SHIELDOFARRAV": [
+      "Q200_SOA"
+    ],
+    "Q200_WISH_COIN": [
+      "Q200"
+    ],
+    "Q200_YELLOW_DYE": [
+      "Q200_COA"
+    ],
+    "Q200_ZEMOMARK": [
+      "Q200"
+    ],
+    "Q200_ZOMBIE_BOOTS": [
+      "Q200_DOV"
+    ],
+    "Q200_ZOMBIE_GLOVES": [
+      "Q200_DOV"
+    ],
+    "Q200_ZOMBIE_LEGS": [
+      "Q200_DOV"
+    ],
+    "Q200_ZOMBIE_MASK": [
+      "Q200_DOV"
+    ],
+    "Q200_ZOMBIE_SHIRT": [
+      "Q200_DOV"
+    ],
+    "QBD1_SPROUT_BURNING": [
+      "QBD1"
+    ],
+    "QBD1_SPROUT_DEAD": [
+      "QBD1"
+    ],
+    "QBD1_SPROUT_HUNGRY": [
+      "QBD1"
+    ],
+    "QBD1_SPROUT_YOUNG": [
+      "QBD1"
+    ],
+    "QIP_SOA_ARRAVSHIELD_COMPLETE": [
+      "SHIELD_OF_ARRAV"
+    ],
+    "QUEST_AMASCUT_ELIDINIAN_MYSTERIES_1": [
+      "QUEST_AMASCUT"
+    ],
+    "QUEST_AMASCUT_ELIDINIAN_MYSTERIES_2": [
+      "QUEST_AMASCUT"
+    ],
+    "QUEST_AZZANADRA_ENERGY_BIK": [
+      "AZZANADRA"
+    ],
+    "QUEST_AZZANADRA_ENERGY_FUL": [
+      "AZZANADRA"
+    ],
+    "QUEST_AZZANADRA_ENERGY_JAS": [
+      "AZZANADRA"
+    ],
+    "QUEST_AZZANADRA_ENERGY_TRINDINE": [
+      "AZZANADRA"
+    ],
+    "QUEST_AZZANADRA_ENERGY_WEN": [
+      "AZZANADRA"
+    ],
+    "QUEST_AZZANADRA_FALADOR_RITUAL_INSTRUCTIONS": [
+      "AZZANADRA"
+    ],
+    "QUEST_AZZANADRA_SILENT_BELL": [
+      "AZZANADRA"
+    ],
+    "QUEST_AZZANADRA_SILENT_BELL_BLESSED": [
+      "AZZANADRA"
+    ],
+    "QUEST_BACON_LIST": [
+      "BACON"
+    ],
+    "QUEST_BACON_PIGLET": [
+      "BACON"
+    ],
+    "QUEST_BACON_SLEEPING_POTION": [
+      "BACON"
+    ],
+    "QUEST_BACON_SPECIFIC_BACON": [
+      "BACON"
+    ],
+    "QUEST_BACON_SPECIFIC_BACON_STACK": [
+      "BACON"
+    ],
+    "QUEST_CRAB_PLANNING_PERMISSION_FORM": [
+      "QUEST_CRAB"
+    ],
+    "QUEST_DESERT_FINALE_RITUAL_FOCUS": [
+      "QUEST_DESERT_FINALE"
+    ],
+    "QUEST_DESERT_FINALE_RITUAL_FOCUS_CORRUPTED": [
+      "QUEST_DESERT_FINALE"
+    ],
+    "QUEST_DESERT_FINALE_SECTION_2_HOLLYHOCK": [
+      "QUEST_DESERT_FINALE"
+    ],
+    "QUEST_DESERT_FINALE_SECTION_2_HYDRANGEA": [
+      "QUEST_DESERT_FINALE"
+    ],
+    "QUEST_DESERT_FINALE_SECTION_2_IRIS": [
+      "QUEST_DESERT_FINALE"
+    ],
+    "QUEST_DESERT_FINALE_SECTION_2_ROSE": [
+      "QUEST_DESERT_FINALE"
+    ],
+    "QUEST_DESERT_SCABARAS_LORE_BOOK": [
+      "QUEST_DESERT_SCABARAS"
+    ],
+    "QUEST_DM_JAS_ITEM": [
+      "DM"
+    ],
+    "QUEST_DM_KERAPAC_TABLET": [
+      "DM"
+    ],
+    "QUEST_DUCK_POTION": [
+      "QUEST_DUCK"
+    ],
+    "QUEST_DUCK_POTION_RECIPE": [
+      "QUEST_DUCK"
+    ],
+    "QUEST_DUCK_REWARD_DUCK": [
+      "QUEST_DUCK"
+    ],
+    "QUEST_EASTER24_BANOFFEE": [
+      "QUEST_EASTER24"
+    ],
+    "QUEST_EASTER24_CARAMEL": [
+      "QUEST_EASTER24"
+    ],
+    "QUEST_EASTER24_DRIED_GRAPES": [
+      "QUEST_EASTER24"
+    ],
+    "QUEST_EASTER24_FRUIT_NUT": [
+      "QUEST_EASTER24"
+    ],
+    "QUEST_EASTER24_MARSHMALLOWS": [
+      "QUEST_EASTER24"
+    ],
+    "QUEST_EASTER24_ROCKY_ROAD": [
+      "QUEST_EASTER24"
+    ],
+    "QUEST_EASTER24_SUGAR": [
+      "QUEST_EASTER24"
+    ],
+    "QUEST_EGW_FINALE_EVACUATION_PASTKEEPER_AMULET": [
+      "EGW_FINALE"
+    ],
+    "QUEST_EGW_FINALE_MOIA_DEVICE": [
+      "EGW_FINALE"
+    ],
+    "QUEST_EGW_FINALE_NEEDLE_SHARD": [
+      "EGW_FINALE"
+    ],
+    "QUEST_ELITEDUNGEONS_DRAGONSTONE_LEFT": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ELITEDUNGEONS_DRAGONSTONE_RIGHT": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ELITEDUNGEONS_EASTERLANDS_CLUE": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ELITEDUNGEONS_WATERBREATHING_FISH": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ELITEDUNGEONS_WATERBREATHING_POTION_FINISHED": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ELITEDUNGEONS_WATERBREATHING_SEAWEED_DRY": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ELITEDUNGEONS_WATERBREATHING_SEAWEED_WET": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ELITEDUNGEONS_WATERBREATHING_VIAL_ENCHANTED_EMPTY": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ELITEDUNGEONS_WATERBREATHING_VIAL_ENCHANTED_FILLED": [
+      "ELITEDUNGEONS"
+    ],
+    "QUEST_ENDGAME_ARMADYL_FEATHER": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_WISHING_WELL_COIN": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_ZAMORAK_MASK_1": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_ZAMORAK_MASK_2": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_ZAMORAK_MASK_3": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_ZAMORAK_MASK_4": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_ZAMORAK_MASK_5": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_ZAMORAK_MASK_6": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_ZAMORAK_MASK_7": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_LABYRINTH_ZAMORAK_MASK_8": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_SLISKE_SUMMONS": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_FORT_CASEFILE": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_EPILOGUE_WALL_SEGMENT": [
+      "QUEST_FORT_EPILOGUE"
+    ],
+    "QUEST_FORT_HOLLYHOCK": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_POTION_BASE": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_POTION_HOLLYHOCK": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_POTION_HOLLYHOCK_UNFINISHED": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_POTION_SUSPICIOUS_MEAT": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_POTION_SUSPICIOUS_MEAT_UNFINISHED": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_POTION_UNIDENTIFIED_SPICES": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_POTION_UNIDENTIFIED_SPICES_UNFINISHED": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_RAPTOR_DRAGONKIN_DEVICE": [
+      "QUEST_FORT_RAPTOR"
+    ],
+    "QUEST_FORT_RAPTOR_POTION": [
+      "QUEST_FORT_RAPTOR"
+    ],
+    "QUEST_FORT_RAPTOR_UNGAEL_PUZZLE_PIECE": [
+      "QUEST_FORT_RAPTOR"
+    ],
+    "QUEST_FORT_SUSPICIOUS_MEAT": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_UNIDENTIFIED_SPICES": [
+      "QUEST_FORT"
+    ],
+    "QUEST_FORT_ZEMO_TOMB_ARTIFACT": [
+      "QUEST_FORT_ZEMO"
+    ],
+    "QUEST_HALLOWEEN24_DRAGON_CAKE": [
+      "QUEST_HALLOWEEN24"
+    ],
+    "QUEST_HALLOWEEN24_DRAGON_HEAD": [
+      "QUEST_HALLOWEEN24"
+    ],
+    "QUEST_HALLOWEEN25_PUMPKIN_SCARECROW_HEAD": [
+      "QUEST_HALLOWEEN25"
+    ],
+    "QUEST_NECROMANCY_CITY_BAND_DRUMSTICKS": [
+      "NECROMANCY_CITY_BAND"
+    ],
+    "QUEST_NECROMANCY_CITY_BAND_GUITAR": [
+      "NECROMANCY_CITY_BAND"
+    ],
+    "QUEST_NECROMANCY_CITY_BAND_PIANO_KEYS_BLACK": [
+      "NECROMANCY_CITY_BAND"
+    ],
+    "QUEST_NECROMANCY_CITY_BAND_PIANO_KEYS_WHITE": [
+      "NECROMANCY_CITY_BAND"
+    ],
+    "QUEST_NECROMANCY_CITY_BAND_TRUMPET": [
+      "NECROMANCY_CITY_BAND"
+    ],
+    "QUEST_NECROMANCY_CITY_OWLERY_CLEANING_BRUSH": [
+      "NECROMANCY_CITY_OWLERY"
+    ],
+    "QUEST_NECROMANCY_CITY_OWLERY_CLEANING_CLOTH": [
+      "NECROMANCY_CITY_OWLERY"
+    ],
+    "QUEST_NECROMANCY_CITY_OWLERY_HOURGLASS": [
+      "NECROMANCY_CITY_OWLERY"
+    ],
+    "QUEST_NECROMANCY_CITY_OWLERY_HOURGLASS_SPRINKLES": [
+      "NECROMANCY_CITY_OWLERY"
+    ],
+    "QUEST_NECROMANCY_CITY_OWLERY_NAILS": [
+      "NECROMANCY_CITY_OWLERY"
+    ],
+    "QUEST_NECROMANCY_CITY_OWLERY_SMASHED_HOURGLASS": [
+      "NECROMANCY_CITY_OWLERY"
+    ],
+    "QUEST_NECROMANCY_CITY_OWLERY_SNAIL_WITH_SPRINKLES": [
+      "NECROMANCY_CITY_OWLERY"
+    ],
+    "QUEST_NECROMANCY_CITY_SMITH_KILI_TOOLS": [
+      "NECROMANCY_CITY_SMITH"
+    ],
+    "QUEST_NECROMANCY_CITY_SMITH_KILI_TOOLS_ENSOULED": [
+      "NECROMANCY_CITY_SMITH"
+    ],
+    "QUEST_NECROMANCY_CITY_SMITH_SOUL_URN": [
+      "NECROMANCY_CITY_SMITH"
+    ],
+    "QUEST_NECROMANCY_HARBINGER_BOOK_OF_HARICANTO": [
+      "QUEST_NECROMANCY_HARBINGER"
+    ],
+    "QUEST_NECROMANCY_HARBINGER_ECTOPLASM": [
+      "QUEST_NECROMANCY_HARBINGER"
+    ],
+    "QUEST_NECROMANCY_HARBINGER_NETTY_DOCUMENTS": [
+      "QUEST_NECROMANCY_HARBINGER"
+    ],
+    "QUEST_NECROMANCY_HARBINGER_NETTY_KEY": [
+      "QUEST_NECROMANCY_HARBINGER"
+    ],
+    "QUEST_NECROMANCY_HARBINGER_SOUL_URN": [
+      "QUEST_NECROMANCY_HARBINGER"
+    ],
+    "QUEST_NECROMANCY_NECROLORD_BASIC_INK": [
+      "QUEST_NECROMANCY_NECROLORD"
+    ],
+    "QUEST_NECROMANCY_NECROLORD_GREATER_CANDLE": [
+      "QUEST_NECROMANCY_NECROLORD"
+    ],
+    "QUEST_NECROMANCY_NECROLORD_GREATER_INK": [
+      "QUEST_NECROMANCY_NECROLORD"
+    ],
+    "QUEST_NECROMANCY_NECROLORD_REGULAR_INK": [
+      "QUEST_NECROMANCY_NECROLORD"
+    ],
+    "QUEST_NECROMANCY_NECROLORD_YUDURA_CORPSE": [
+      "QUEST_NECROMANCY_NECROLORD"
+    ],
+    "QUEST_NECROMANCY_TUTORIAL_BASIC_GHOSTLY_INK": [
+      "QUEST_NECROMANCY_TUTORIAL"
+    ],
+    "QUEST_NECROMANCY_TUTORIAL_BASIC_RITUAL_CANDLE": [
+      "QUEST_NECROMANCY_TUTORIAL"
+    ],
+    "QUEST_NECROMANCY_TUTORIAL_BONES": [
+      "QUEST_NECROMANCY_TUTORIAL"
+    ],
+    "QUEST_NECROMANCY_WARLOCK_BOOK_BLOOD": [
+      "QUEST_NECROMANCY_WARLOCK"
+    ],
+    "QUEST_NECROMANCY_WARLOCK_BOOK_BLOOD_DAMAGED": [
+      "QUEST_NECROMANCY_WARLOCK"
+    ],
+    "QUEST_NECROMANCY_WARLOCK_BOOK_ICE": [
+      "QUEST_NECROMANCY_WARLOCK"
+    ],
+    "QUEST_NECROMANCY_WARLOCK_BOOK_ICE_DAMAGED": [
+      "QUEST_NECROMANCY_WARLOCK"
+    ],
+    "QUEST_NECROMANCY_WARLOCK_BOOK_SHADOW": [
+      "QUEST_NECROMANCY_WARLOCK"
+    ],
+    "QUEST_NECROMANCY_WARLOCK_BOOK_SHADOW_DAMAGED": [
+      "QUEST_NECROMANCY_WARLOCK"
+    ],
+    "QUEST_NECROMANCY_WARLOCK_BOOK_SMOKE": [
+      "QUEST_NECROMANCY_WARLOCK"
+    ],
+    "QUEST_NECROMANCY_WARLOCK_BOOK_SMOKE_DAMAGED": [
+      "QUEST_NECROMANCY_WARLOCK"
+    ],
+    "QUEST_OSSEOUS_CRYSTAL": [
+      "QUEST_OSSEOUS"
+    ],
+    "QUEST_OSSEOUS_CRYSTAL_DAMAGED": [
+      "QUEST_OSSEOUS"
+    ],
+    "QUEST_PRINCESS_FINEST_DOOGLE_LEAVES": [
+      "QUEST_PRINCESS"
+    ],
+    "QUEST_PRINCESS_JUCY_REDBERRIES": [
+      "QUEST_PRINCESS"
+    ],
+    "QUEST_PRINCESS_PIE": [
+      "QUEST_PRINCESS"
+    ],
+    "QUEST_PRINCESS_SAUSAGE": [
+      "QUEST_PRINCESS"
+    ],
+    "QUEST_PRINCESS_SHRIKE_FEATHER": [
+      "QUEST_PRINCESS"
+    ],
+    "QUEST_PRINCESS_SMOKED_SALMON": [
+      "QUEST_PRINCESS"
+    ],
+    "QUEST_PRINCESS_TENDER_MEAT": [
+      "QUEST_PRINCESS"
+    ],
+    "QUEST_REBIRTH_SANCTUM_POTION": [
+      "QUEST_REBIRTH_SANCTUM"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_CHECKLIST": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_LEDGER": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_NOTE": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_WARDEN_NOTE_1": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_WARDEN_NOTE_2": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_WARDEN_NOTE_3": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_SHADOW_JOURNAL": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SISTER_ACID": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_BLADE": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_BOTTLE": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_BOTTLE_STRING": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_BRICK": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_CLOTH": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_CRYSTALS": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_DRAGONKIN_FOOD": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_FLAIL": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_PLATE": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_PLATE_HALF": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_POTION": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_SARADOMIN_KEY": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_SISTER_ZAMORAK_KEY": [
+      "KINDRED_SPIRITS"
+    ],
+    "QUEST_STAR_COORDINATES_SCROLL": [
+      "QUEST_STAR"
+    ],
+    "QUEST_STAR_LARGE_STARBLOOM": [
+      "QUEST_STAR"
+    ],
+    "QUEST_STAR_MAGICAL_METEORITE_CHUNK": [
+      "QUEST_STAR"
+    ],
+    "QUEST_TRAIL_CHAROS_JOURNAL": [
+      "TRAIL"
+    ],
+    "QUEST_TRAIL_CHAROS_NECKLACE": [
+      "TRAIL"
+    ],
+    "QUEST_TRAIL_DUCHESS_CASKET": [
+      "TRAIL"
+    ],
+    "QUEST_TRAIL_DUCHESS_CASKET_KEY": [
+      "TRAIL"
+    ],
+    "QUEST_TRAIL_SLIDER_PUZZLEBOX": [
+      "TRAIL"
+    ],
+    "QUEST_TRAIL_START_CLUE": [
+      "TRAIL"
+    ],
+    "QUEST_VORKATH_RITUAL_FOCUS": [
+      "QUEST_VORKATH"
+    ],
+    "QUEST_VORKATH_RITUAL_FOCUS_BASE_DAMAGED": [
+      "QUEST_VORKATH"
+    ],
+    "QUEST_VORKATH_RITUAL_FOCUS_CORE_DAMAGED": [
+      "QUEST_VORKATH"
+    ],
+    "QUEST_VORKATH_RITUAL_FOCUS_DAMAGED": [
+      "QUEST_VORKATH"
+    ],
+    "QUEST_VORKATH_SHADOW_REALM_BOOK": [
+      "QUEST_VORKATH"
+    ],
+    "QUEST_VORKATH_ZORGOTH_JOURNAL": [
+      "QUEST_VORKATH"
+    ],
+    "QUEST_WENDLE_CONNECTIONS_MEAD": [
+      "QUEST_WENDLE_CONNECTIONS"
+    ],
+    "QUEST_WENDLE_SANGUINE_ANTISANGUINE": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_ANTISANGUINE_RECIPE": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_CRUSHED_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_MUSHROOM": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_MUSHROOM_30G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_MUSHROOM_60G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_MUSHROOM_90G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_PRESSED_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_RUINED_CRUSHED_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_RUINED_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_RUINED_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_RUINED_MUSHROOM": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_RUINED_POTION": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_CRUSHED_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_MUSHROOM": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_MUSHROOM_30G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_MUSHROOM_60G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_MUSHROOM_90G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_PRESSED_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_CRUSHED_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_MUSHROOM": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_MUSHROOM_30G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_MUSHROOM_60G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_MUSHROOM_90G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_PRESSED_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_PRESSED_FLOWER_CRUSHED_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_PRESSED_FLOWER_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_PRESSED_FLOWER_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_PRESSED_FLOWER_MUSHROOM": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_PRESSED_FLOWER_MUSHROOM_60G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_PRESSED_FLOWER_MUSHROOM_90G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_CRUSHED_HEDGEHOG_SPINES_PRESSED_FLOWER_PRESSED_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_HEDGEHOG_SPINES": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_MUSHROOM": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_MUSHROOM_30G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_MUSHROOM_60G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_MUSHROOM_90G": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WENDLE_SANGUINE_VIAL_OIL_S_PRESSED_FLOWER": [
+      "QUEST_WENDLE_SANGUINE"
+    ],
+    "QUEST_WIZARD_CHILD_BIRD_BONES": [
+      "QUEST_WIZARD_CHILD"
+    ],
+    "QUEST_WIZARD_CHILD_BUNCH_OF_FLOWERS": [
+      "QUEST_WIZARD_CHILD"
+    ],
+    "QUEST_WIZARD_CHILD_FLOWER": [
+      "QUEST_WIZARD_CHILD"
+    ],
+    "QUEST_XMAS24_CHRISTMAS_DYE": [
+      "QUEST_XMAS24"
+    ],
+    "QUEST_XMAS24_PIXIE_FINDER": [
+      "QUEST_XMAS24"
+    ],
+    "QUEST_XMAS24_PIXIE_UNIFORMS": [
+      "QUEST_XMAS24"
+    ],
+    "QUEST_XMAS24_PIXIE_UNIFORM_PATTERN": [
+      "QUEST_XMAS24"
+    ],
+    "QUEST_XMAS25_CHISEL": [
+      "QUEST_XMAS25"
+    ],
+    "QUEST_XMAS25_LENS": [
+      "QUEST_XMAS25"
+    ],
+    "QUEST_XMAS25_LESSER_BRANCH": [
+      "QUEST_XMAS25"
+    ],
+    "QUEST_XMAS25_LESSER_CARROT": [
+      "QUEST_XMAS25"
+    ],
+    "QUEST_XMAS25_PERFECT_BRANCH": [
+      "QUEST_XMAS25"
+    ],
+    "QUEST_XMAS25_PERFECT_CARROT": [
+      "QUEST_XMAS25"
+    ],
+    "QUEST_XMAS25_PERFECT_COAL": [
+      "QUEST_XMAS25"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_BOOK": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_CHTHONIAN_BLOOD": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_CURE": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_DUD_CONCOCTION": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_1": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_2": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_3": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_4": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_5": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_6": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_7": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_8": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_CONCOCTION_9": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_JOURNAL": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_POTION_NOTES_1": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_POTION_NOTES_2": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_RANCID_WATER": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_SCROLL": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_SYRINGE": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_DUNGEON_PRISONER_KEY": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_DUNGEON_PRISONER_ROBES": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_DUNGEON_ROBES_BOTTOM": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_DUNGEON_ROBES_HEAD": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_DUNGEON_ROBES_TOP": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_BOOK": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_CRATE": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_ENERGY_SCANNER": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_A": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_B": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_C": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_D": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_E": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_F": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_G": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_H": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_I": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_J": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_K": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_L": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_M": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_N": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_O": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_P": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_Q": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_R": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_S": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_T": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_U": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_V": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_W": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_X": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_Y": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_RUNE_Z": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EFFIGY_CRATE": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EFFIGY_PLAYER": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_GUTHIXIAN_ENERGY": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_REWARD_DEMON_TRANSMOG": [
+      "ZAMORAK"
+    ],
+    "RA4_FLOWER": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_1": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_2": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_3": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_4": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_5": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_6": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_CABINET_KEY": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_MOULD_1": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_MOULD_2": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_MOULD_3": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_MOULD_4": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_MOULD_5": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA4_KEY_MOULD_6": [
+      "KING_OF_THE_DWARVES"
+    ],
+    "RA5_EXPLOSIVE_GEAR": [
+      "BIRTHRIGHT_OF_THE_DWARVES"
+    ],
+    "RA5_POST_QUEST_BOOK": [
+      "BIRTHRIGHT_OF_THE_DWARVES"
+    ],
+    "RA5_ROYAL_DWARVEN_SEAL": [
+      "BIRTHRIGHT_OF_THE_DWARVES"
+    ],
+    "RA5_SPIES_VIGR_LETTERS": [
+      "BIRTHRIGHT_OF_THE_DWARVES"
+    ],
+    "RECOMMENDEDLETTER": [
+      "DIG_SITE"
+    ],
+    "ROCKPICK": [
+      "DIG_SITE"
+    ],
+    "ROCK_SAMPLE1": [
+      "DIG_SITE"
+    ],
+    "ROCK_SAMPLE2": [
+      "DIG_SITE"
+    ],
+    "ROCK_SAMPLE3": [
+      "DIG_SITE"
+    ],
+    "ROMCOM_ENGRAVED_RING": [
+      "GUNNARS_GROUND"
+    ],
+    "ROMCOM_LOVE_POEM": [
+      "GUNNARS_GROUND"
+    ],
+    "ROMCOM_POEM": [
+      "GUNNARS_GROUND"
+    ],
+    "ROMCOM_QUEST_RING": [
+      "GUNNARS_GROUND"
+    ],
+    "RUBBER_TUBE": [
+      "ERNEST_THE_CHICKEN"
+    ],
+    "SEREN_BAXTORIAN_BOOK": [
+      "SEREN"
+    ],
+    "SEREN_ELUNED_GOODBYE": [
+      "SEREN"
+    ],
+    "SILVERLIGHT": [
+      "DEMON_SLAYER"
+    ],
+    "SISTER_SLISKE_LORE_BOOK_ASYLUM": [
+      "KINDRED_SPIRITS"
+    ],
+    "SISTER_SLISKE_LORE_BOOK_OREB": [
+      "KINDRED_SPIRITS"
+    ],
+    "SISTER_SLISKE_LORE_BOOK_RAMBLING": [
+      "KINDRED_SPIRITS"
+    ],
+    "SISTER_SLISKE_LORE_BOOK_XAUTAK": [
+      "KINDRED_SPIRITS"
+    ],
+    "SLISKE1_BARROWS_AMULET": [
+      "SLISKE1"
+    ],
+    "SLISKE1_ELVEN_RING_INV": [
+      "SLISKE1"
+    ],
+    "SLISKE1_INVITATION_BOX": [
+      "SLISKE1"
+    ],
+    "SLISKE1_MASK_LIGHT": [
+      "SLISKE1"
+    ],
+    "SLISKE1_MASK_SHADOW": [
+      "SLISKE1"
+    ],
+    "SLISKE1_NOTEBOOK": [
+      "SLISKE1"
+    ],
+    "SLISKE1_ORDERS_LETTER": [
+      "SLISKE1"
+    ],
+    "SLISKE1_PLAYER_INVITATION": [
+      "SLISKE1"
+    ],
+    "SLISKE1_RIDDLE_DEATH": [
+      "SLISKE1"
+    ],
+    "SLISKE1_RIDDLE_FIRE": [
+      "SLISKE1"
+    ],
+    "SLISKE1_RIDDLE_LIFE": [
+      "SLISKE1"
+    ],
+    "SLISKE1_RIDDLE_LIGHT": [
+      "SLISKE1"
+    ],
+    "SLISKE1_RIDDLE_SAND": [
+      "SLISKE1"
+    ],
+    "SLISKE1_RIDDLE_SHADOW": [
+      "SLISKE1"
+    ],
+    "SLISKE1_RIDDLE_TIME": [
+      "SLISKE1"
+    ],
+    "SLISKE1_RIDDLE_WATER": [
+      "SLISKE1"
+    ],
+    "SLISKE1_SARADOMIN_NECKLACE_INV": [
+      "SLISKE1"
+    ],
+    "SLISKE1_UNDERWORLD_BOOK": [
+      "SLISKE1"
+    ],
+    "SLISKE2_BLACK_KNIGHT_POISON": [
+      "SLISKE2"
+    ],
+    "SLISKE2_CELL_KEY": [
+      "SLISKE2"
+    ],
+    "SLISKE2_KHAZARD_ITEM": [
+      "SLISKE2"
+    ],
+    "SLISKE2_MASK_LIGHT": [
+      "SLISKE2"
+    ],
+    "SLISKE2_MASK_LIGHT_POCKET": [
+      "SLISKE2"
+    ],
+    "SLISKE2_MASK_SHADOW": [
+      "SLISKE2"
+    ],
+    "SLISKE2_MASK_SHADOW_POCKET": [
+      "SLISKE2"
+    ],
+    "SLISKE2_MOIA_DEVICE": [
+      "SLISKE2"
+    ],
+    "SLUG3_MIND_CONTROL_SERUM": [
+      "SALT_IN_THE_WOUND"
+    ],
+    "SPECIMEN_BRUSH": [
+      "DIG_SITE"
+    ],
+    "SPECIMEN_JAR": [
+      "DIG_SITE"
+    ],
+    "SWEPT_BROOM": [
+      "SWEPT_AWAY"
+    ],
+    "SWEPT_CAT_POTION": [
+      "SWEPT_AWAY"
+    ],
+    "SWEPT_NEWT": [
+      "SWEPT_AWAY"
+    ],
+    "SWEPT_OINTMENT": [
+      "SWEPT_AWAY"
+    ],
+    "SWEPT_WAND": [
+      "SWEPT_AWAY"
+    ],
+    "THE_SHIELD_OF_ARRAV": [
+      "SHIELD_OF_ARRAV"
+    ],
+    "THIGUI_CHALICE": [
+      "BUYERS_AND_CELLARS"
+    ],
+    "THIGUI_CHALICE_KEY": [
+      "BUYERS_AND_CELLARS"
+    ],
+    "THIGUI_FLYER": [
+      "BUYERS_AND_CELLARS"
+    ],
+    "THIGUI_PAMPHLET": [
+      "BUYERS_AND_CELLARS"
+    ],
+    "TMF_BANDOS_HISTORY": [
+      "MIGHTY_FALL"
+    ],
+    "TMF_EXPIRED_SPIN_TOKEN": [
+      "MIGHTY_FALL"
+    ],
+    "TMF_INFILTRATOR_NOTE": [
+      "MIGHTY_FALL"
+    ],
+    "TMF_YELPS_CASHBAG": [
+      "MIGHTY_FALL"
+    ],
+    "TMF_YELPS_CASHBAG_EMPTY": [
+      "MIGHTY_FALL"
+    ],
+    "TPR_DIVINE_SIMULACRUM_DARK": [
+      "FOTG"
+    ],
+    "TPR_DIVINE_SIMULACRUM_LIGHT": [
+      "FOTG"
+    ],
+    "TPR_MAH_ENERGY": [
+      "FOTG"
+    ],
+    "TPR_MAH_MEMORY": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_S01": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_S02": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_S03": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_S04": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z01": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z02": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z03": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z04": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z05": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z06": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z07": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z08": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z09": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z10": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z11": [
+      "FOTG"
+    ],
+    "TPR_MEMO_CRYSTAL_Z12": [
+      "FOTG"
+    ],
+    "TPR_ZAROS_SHARD": [
+      "FOTG"
+    ],
+    "TRAY_EMPTY": [
+      "DIG_SITE"
+    ],
+    "TRAY_GOLD": [
+      "DIG_SITE"
+    ],
+    "TRAY_MUD": [
+      "DIG_SITE"
+    ],
+    "TROWEL": [
+      "DIG_SITE"
+    ],
+    "TUTISLAND_REWARD_SEACUCUMBER": [
+      "BENEATH_CURSED_TIDES"
+    ],
+    "TUTISLAND_REWARD_SEAWEED": [
+      "BENEATH_CURSED_TIDES"
+    ],
+    "TUTISLAND_REWARD_SEAWEED_BLUE": [
+      "BENEATH_CURSED_TIDES"
+    ],
+    "TUTISLAND_REWARD_SEAWEED_GREEN": [
+      "BENEATH_CURSED_TIDES"
+    ],
+    "TUTISLAND_REWARD_SEAWEED_RED": [
+      "BENEATH_CURSED_TIDES"
+    ],
+    "TZHAAR2_JOURNAL": [
+      "TZHAAR2"
+    ],
+    "TZHAAR2_TOKKUL": [
+      "TZHAAR2"
+    ],
+    "TZHAAR3_COMMORB": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_KNIFE": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_MACE": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_MAUL": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_NOTE": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_STAFF": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_SWORD": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_THROWINGRING": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_TOKKUL1": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_TOKKUL1_FRAGMENT": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_TOKKUL2": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_TOKKUL2_FRAGMENT": [
+      "TZHAAR3"
+    ],
+    "TZHAAR3_TOKKUL3": [
+      "TZHAAR3"
+    ],
+    "UNIDENTIFIED_LIQUID": [
+      "DIG_SITE"
+    ],
+    "UNIDENTIFIED_POWDER": [
+      "DIG_SITE"
+    ],
+    "VALENTINES2020_GIANT_TOP_HAT": [
+      "ONCE_UPON_A_SLIME"
+    ],
+    "VALENTINES2020_GREEN_BUCKET": [
+      "ONCE_UPON_A_SLIME"
+    ],
+    "VALENTINES2020_LIQUID_BUCKET": [
+      "ONCE_UPON_A_SLIME"
+    ],
+    "VALENTINES2020_PINK_BUCKET": [
+      "ONCE_UPON_A_SLIME"
+    ],
+    "VALENTINES2020_REG_TOP_HAT": [
+      "ONCE_UPON_A_SLIME"
+    ],
+    "VALENTINES2020_SLIME_PIECE": [
+      "ONCE_UPON_A_SLIME"
+    ],
+    "VIB2_QUEST_LETTER_BUNDLE": [
+      "VIB2"
+    ],
+    "VIB2_QUEST_VIOLETS_DRAWING": [
+      "VIB2"
+    ],
+    "VKQ2_BOX": [
+      "VKQ2"
+    ],
+    "VKQ2_BUG": [
+      "VKQ2"
+    ],
+    "VKQ2_CELLARKEY": [
+      "VKQ2"
+    ],
+    "VKQ2_CLUESCROLL": [
+      "VKQ2"
+    ],
+    "VKQ2_COMMORB": [
+      "VKQ2"
+    ],
+    "VKQ2_INSIGNIA": [
+      "VKQ2"
+    ],
+    "VKQ2_JOIST": [
+      "VKQ2"
+    ],
+    "VKQ2_LOG": [
+      "VKQ2"
+    ],
+    "VKQ2_PESTKEY": [
+      "VKQ2"
+    ],
+    "VKQ2_PLANK": [
+      "VKQ2"
+    ],
+    "VKQ2_PUZZLEBOX": [
+      "VKQ2"
+    ],
+    "VKQ2_SHARDS": [
+      "VKQ2"
+    ],
+    "VKQ2_WARRANT": [
+      "VKQ2"
+    ],
+    "VKQ2_WHISTLE": [
+      "VKQ2"
+    ],
+    "VKQ2_WSHOP_GAFF": [
+      "VKQ2"
+    ],
+    "VKQ2_WSHOP_HOOK": [
+      "VKQ2"
+    ],
+    "VKQ2_WSHOP_STRIP": [
+      "VKQ2"
+    ],
+    "VKQ2_WSHOP_TOOL": [
+      "VKQ2"
+    ],
+    "VKQ3_BLACK_FULL_HELM": [
+      "VKQ3"
+    ],
+    "VKQ3_BLACK_PLATEBODY": [
+      "VKQ3"
+    ],
+    "VKQ3_BLACK_PLATELEGS": [
+      "VKQ3"
+    ],
+    "VKQ3_KORASI_SWORD_BOSS": [
+      "VKQ3"
+    ],
+    "VKQ3_PUZZ1_BLOCK_W2": [
+      "VKQ3"
+    ],
+    "VKQ3_PUZZ1_BLOCK_W3": [
+      "VKQ3"
+    ],
+    "VKQ3_PUZZ1_BLOCK_W4": [
+      "VKQ3"
+    ],
+    "VKQ3_PUZZ1_BLOCK_W5": [
+      "VKQ3"
+    ],
+    "VKQ3_PUZZ1_BLOCK_W6": [
+      "VKQ3"
+    ],
+    "VKQ3_PUZZ2_FUSE": [
+      "VKQ3"
+    ],
+    "VKQ3_PUZZ2_FUSE_BROKEN": [
+      "VKQ3"
+    ],
+    "WITCHES_DIARY": [
+      "WITCHS_HOUSE"
+    ],
+    "WITCHES_DOORKEY": [
+      "WITCHS_HOUSE"
+    ],
+    "WITCHES_SHEDKEY": [
+      "WITCHS_HOUSE"
+    ],
+    "WOLF_ANCIENT_WOLF_BONE_AMULET": [
+      "WOLF_WHISTLE"
+    ],
+    "WOLF_EMBROIDERED_POUCH": [
+      "WOLF_WHISTLE"
+    ],
+    "WOLF_GIANT_WOLPERTINGER_POUCH": [
+      "WOLF_WHISTLE"
+    ],
+    "WOLF_HARE_MEAT": [
+      "WOLF_WHISTLE"
+    ],
+    "WOLF_RARE_ITEMS": [
+      "WOLF_WHISTLE"
+    ],
+    "XMAS11_XMAS_REWARD_WAND": [
+      "XMAS_2011"
+    ],
+    "XMAS18_QUEST_EMPTY_BUCKET": [
+      "XMAS18"
+    ],
+    "XMAS18_QUEST_FIREFLY": [
+      "XMAS18"
+    ],
+    "XMAS18_QUEST_MAPLE_SYRUP": [
+      "XMAS18"
+    ],
+    "ZAROSSTONETABLET": [
+      "DIG_SITE"
+    ]
+  }
+}

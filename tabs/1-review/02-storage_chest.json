@@ -1,0 +1,354 @@
+{
+  "id": "storage_chest",
+  "label": "Storage Chest",
+  "icon": "MAKINGHISTORY_CHEST",
+  "sections": [
+    {
+      "label": "Non-reclaimable",
+      "id": "non_reclaimable"
+    },
+    {
+      "label": "Reclaimable (chest unlock needed)",
+      "id": "reclaimable"
+    }
+  ],
+  "rule": "storage_chest",
+  "items": {
+    "AGRITH_SIGIL": [
+      "SHADOW_OF_THE_STORM"
+    ],
+    "BRAIN_INV_SARADOMIN_BOOK": [
+      "GREAT_BRAIN_ROBBERY"
+    ],
+    "BULLROARER": [
+      "LEGENDS"
+    ],
+    "BXP_PNR_AMULET": [
+      "WHATS_MINE_IS_YOURS",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK1",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK2",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK3",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK4",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK5",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK6",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK7",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK8",
+      "WHATS_MINE_IS_YOURS_BORIC_TASK1",
+      "WHATS_MINE_IS_YOURS_BORIC_TASK2",
+      "WHATS_MINE_IS_YOURS_BORIC_TASK3"
+    ],
+    "CARNILLEANCHESTKEY": [
+      "HAZEEL_CULT"
+    ],
+    "CARNILLEAN_ARMOUR": [
+      "HAZEEL_CULT"
+    ],
+    "CARNI_TREASURECHEST_KEYRING": [
+      "CARNILLEAN_RISING"
+    ],
+    "CATTLEPROD": [
+      "SHEEP_HERDER"
+    ],
+    "CONTACT_KALEEF_SCROLL": [
+      "CONTACT"
+    ],
+    "DARKLIGHT": [
+      "SHADOW_OF_THE_STORM"
+    ],
+    "DEAL_WRENCH_BLESSED": [
+      "RUM_DEAL"
+    ],
+    "EADGAR_FAKE_MAN": [
+      "EADGARS_RUSE"
+    ],
+    "ECTOPHIAL": [
+      "GHOSTS_AHOY"
+    ],
+    "EGQ_AZZANADRA_EMPTY_OBSERVATION": [
+      "HEART_OF_STONE"
+    ],
+    "EGWD_PRERELEASE_SHARD": [
+      "EGWD_PRERELEASE"
+    ],
+    "EMPTY_OGRE_BELLOWS": [
+      "BIG_CHOMPY_BIRD_HUNTING"
+    ],
+    "FD_RING_VISIBILITY": [
+      "DESERT_TREASURE"
+    ],
+    "FELINEMEDAL": true,
+    "FILLED_OGRE_BELLOW1": [
+      "BIG_CHOMPY_BIRD_HUNTING"
+    ],
+    "FILLED_OGRE_BELLOW2": [
+      "BIG_CHOMPY_BIRD_HUNTING"
+    ],
+    "FILLED_OGRE_BELLOW3": [
+      "BIG_CHOMPY_BIRD_HUNTING"
+    ],
+    "FOTG2_MAH_SHARD": [
+      "FOTG2"
+    ],
+    "GLARIALS_AMULET_WATERFALL_QUEST": [
+      "WATERFALL",
+      "ROVING_ELVES",
+      "SEREN"
+    ],
+    "GLARIALS_PEBBLE_WATERFALL_QUEST": [
+      "WATERFALL",
+      "ROVING_ELVES"
+    ],
+    "GNOME_AMULET": [
+      "TREE_GNOME_VILLAGE"
+    ],
+    "GOWER_CABBAGESPEAK_AMULET": [
+      "GOWER"
+    ],
+    "GOWER_DISC_OF_RETURNING": [
+      "GOWER"
+    ],
+    "GRAIL_BELL": [
+      "HOLY_GRAIL"
+    ],
+    "GRANDTREE_GLOUGHSKEY": [
+      "GRAND_TREE"
+    ],
+    "HAUNTEDMINE_LIFT_KEY": [
+      "HAUNTED_MINE"
+    ],
+    "HEARTSTEALER_MASK_DISGUISE": [
+      "HEARTSTEALER"
+    ],
+    "HOLY_GRAIL": [
+      "KINGS_RANSOM",
+      "HOLY_GRAIL"
+    ],
+    "HOLY_TABLE_NAPKIN": [
+      "HOLY_GRAIL"
+    ],
+    "HORROR_KEY": [
+      "HORROR_FROM_THE_DEEP"
+    ],
+    "ICE_GLOVES": [
+      "HEROES"
+    ],
+    "IKOV_BOOTSOFLIGHTNESS": true,
+    "IKOV_BOOTSOFLIGHTNESSWORN": true,
+    "IKOV_PENDANTOFLUCIEN": [
+      "TEMPLE_OF_IKOV"
+    ],
+    "KHAZARD_CELLKEYS": [
+      "FIGHT_ARENA"
+    ],
+    "LTEP_SPICES_REWARD": [
+      "LET_THEM_EAT_PIE"
+    ],
+    "LUC2_LUCIEN_TELEORB": [
+      "WHILE_GUTHIX_SLEEPS"
+    ],
+    "LUC2_MOVARIO_TEMPERATURE_NOTES": [
+      "WHILE_GUTHIX_SLEEPS"
+    ],
+    "LUNAR_SEAL_OF_PASSAGE": [
+      "LUNAR_DIPLOMACY"
+    ],
+    "MAGIC_GOLDEN_FEATHER": [
+      "HOLY_GRAIL"
+    ],
+    "MAGIC_WHISTLE": [
+      "HOLY_GRAIL"
+    ],
+    "MAH5_BOBS_COLLAR": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_NECKLACE": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TO_ROBERT_NOTE": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAH5_TO_YOU_NOTE": [
+      "RITUAL_OF_THE_MAHJARRAT"
+    ],
+    "MAHMEM_ENGRAMMETER": [
+      "MAHMEM"
+    ],
+    "MAHMEM_ENGRAMMETER_FRENESKAE": [
+      "MAHMEM"
+    ],
+    "MARK_OF_HAZEEL": [
+      "HAZEEL_CULT"
+    ],
+    "MDAUGHTER_BEAR_HELMET": [
+      "MOUNTAIN_DAUGHTER"
+    ],
+    "MISC_KEY": [
+      "HEROES"
+    ],
+    "MM_SIGIL": [
+      "MONKEY_MADNESS"
+    ],
+    "MOURNING_COLOUR_WHEEL": [
+      "MOURNINGS_END_PART_2"
+    ],
+    "MOURNING_CRYSTAL_TRINKET": [
+      "MOURNINGS_END_PART_2"
+    ],
+    "OLAF_TREASUREMAP": [
+      "OLAFS"
+    ],
+    "OWEN1_CABBAGE": [
+      "OWEN1"
+    ],
+    "OWEN1_SKULL": [
+      "OWEN1"
+    ],
+    "PENG_BTTF_AMULET": [
+      "PENG_BTTF"
+    ],
+    "PLAGUE_JACKET": [
+      "SHEEP_HERDER"
+    ],
+    "PLAGUE_TROUSERS": [
+      "SHEEP_HERDER"
+    ],
+    "PNR_AMULET": [
+      "WHATS_MINE_IS_YOURS",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK1",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK2",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK3",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK4",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK5",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK6",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK7",
+      "WHATS_MINE_IS_YOURS_DORIC_TASK8",
+      "WHATS_MINE_IS_YOURS_BORIC_TASK1",
+      "WHATS_MINE_IS_YOURS_BORIC_TASK2",
+      "WHATS_MINE_IS_YOURS_BORIC_TASK3"
+    ],
+    "PNR_MONKEY_NOTE": [
+      "WHATS_MINE_IS_YOURS_DORIC_TASK8"
+    ],
+    "PNR_MONKEY_THANKS_NOTE": [
+      "WHATS_MINE_IS_YOURS_DORIC_TASK8"
+    ],
+    "QBD1_SIRENS_NECKLACE": [
+      "QBD1"
+    ],
+    "QUEST_DESERT_LEELA_REWARD_BRACELET": [
+      "QUEST_DESERT_LEELA"
+    ],
+    "QUEST_DM_KERAPAC_TABLET": [
+      "DM"
+    ],
+    "QUEST_DUCK_REWARD_DUCK": [
+      "QUEST_DUCK"
+    ],
+    "QUEST_ENDGAME_SHADOW_NECKLACE": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_ENDGAME_SHADOW_RING": [
+      "SLISKES_ENDGAME"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_CHECKLIST": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_NOTE": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_WARDEN_NOTE_1": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_WARDEN_NOTE_2": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_SENNTISTEN_BLOOD_WARDEN_NOTE_3": [
+      "QUEST_SENNTISTEN"
+    ],
+    "QUEST_STAR_MAGICAL_METEORITE_CHUNK": [
+      "QUEST_STAR"
+    ],
+    "QUEST_TRAIL_CHAROS_NECKLACE": [
+      "TRAIL"
+    ],
+    "QUEST_TRAIL_CHAROS_NECKLACE_UPGRADED": [
+      "TRAIL",
+      "CHAROS"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_BOOK": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_ASYLUM_NABOR_JOURNAL": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_EDICTS_BOOK": [
+      "ZAMORAK"
+    ],
+    "QUEST_ZAMORAK_REWARD_DEMON_TRANSMOG": [
+      "ZAMORAK"
+    ],
+    "RA5_ROYAL_DWARVEN_SEAL": [
+      "BIRTHRIGHT_OF_THE_DWARVES"
+    ],
+    "REGICIDE_CRYSTAL_PENDANT": [
+      "REGICIDE"
+    ],
+    "REGICIDE_QUEST_KINGS_SUMMONS": [
+      "REGICIDE"
+    ],
+    "RING_OF_CHAROS": [
+      "CREATURE_OF_FENKENSTRAIN"
+    ],
+    "RING_OF_CHAROS_UNLOCKED": [
+      "GARDEN_OF_TRANQUILLITY"
+    ],
+    "SANG_VELIAF_MESSAGE": [
+      "DARKNESS_OF_HALLOWVALE"
+    ],
+    "SHADOW_MAJ_SHADOW_SWORD": [
+      "GENERALS_SHADOW"
+    ],
+    "SILVERLIGHT": [
+      "DEMON_SLAYER"
+    ],
+    "SLISKE1_INVITATION_BOX": [
+      "SLISKE1"
+    ],
+    "SLISKE2_MOIA_DEVICE": [
+      "SLISKE2"
+    ],
+    "TMF_YELPS_CASHBAG": [
+      "MIGHTY_FALL"
+    ],
+    "TNS_NEEDLE_1": [
+      "TNS"
+    ],
+    "TNS_NEEDLE_2": [
+      "TNS"
+    ],
+    "TNS_NEEDLE_3": [
+      "TNS"
+    ],
+    "TNS_NEEDLE_PQ": [
+      "TNS"
+    ],
+    "TPR_ZAROS_SHARD": [
+      "FOTG"
+    ],
+    "TSD_RING": [
+      "WORLD_WAKES"
+    ],
+    "TWOCATS_MOUSE_TOY": [
+      "TAIL_OF_TWO_CATS"
+    ],
+    "TZHAAR3_COMMORB": [
+      "TZHAAR3"
+    ],
+    "ZORGOTHS_SOUL_RING": [
+      "QUEST_VORKATH"
+    ],
+    "ZQDEADBEADS": [
+      "SHILO_VILLAGE"
+    ]
+  }
+}

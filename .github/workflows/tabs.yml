@@ -1,0 +1,38 @@
+name: Bank Cleaner tabs
+on:
+  push:
+    branches: [main]
+    paths: ['tabs/**', 'tools/manifest.py', '.github/workflows/tabs.yml']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y lua5.4
+      - run: python3 tools/manifest.py
+      - run: lua5.4 tests/tabs_test.lua
+  publish:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/manifest.py
+      - name: Commit changed versions
+        run: |
+          git add tabs/manifest.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update Bank Cleaner tab versions"
+          git push origin HEAD:main

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "folders": [
+    {
+      "label": "Review",
+      "icon": "MISC_KEY",
+      "tabs": [
+        {
+          "id": "quest_items",
+          "path": "tabs/1-review/01-quest_items.json",
+          "sha": "bbe02a5905f9dead1d78f4f1261bccc916438dba"
+        },
+        {
+          "id": "storage_chest",
+          "path": "tabs/1-review/02-storage_chest.json",
+          "sha": "73810081c320aade6128b3c697b398ab10b87ba8"
+        },
+        {
+          "id": "diango",
+          "path": "tabs/1-review/03-diango.json",
+          "sha": "2fa274324997705e84dcd355bbe1d1ec1f8030a6"
+        }
+      ]
+    },
+    {
+      "label": "Utility storage",
+      "icon": "MENAPHOS_FACTION_WORKER_BANK_CHEST",
+      "tabs": [
+        {
+          "id": "metal_bank",
+          "path": "tabs/2-utility-storage/01-metal_bank.json",
+          "sha": "e50cfac0e444b324525071b6ec910c522c85ceab"
+        },
+        {
+          "id": "clue_carrier",
+          "path": "tabs/2-utility-storage/02-clue_carrier.json",
+          "sha": "4cfb1b973beb4c333ec49d10b3ea6e52240974a6"
+        },
+        {
+          "id": "tool_leprechaun",
+          "path": "tabs/2-utility-storage/03-tool_leprechaun.json",
+          "sha": "900d4e93b0fbda1d070a567b9d9b9d34914bc50d"
+        },
+        {
+          "id": "focus_storage",
+          "path": "tabs/2-utility-storage/04-focus_storage.json",
+          "sha": "f33ebf28c280cc0b7bb138508330d2d4c9eba847"
+        },
+        {
+          "id": "spirits",
+          "path": "tabs/2-utility-storage/05-spirits.json",
+          "sha": "131e3befe5282f1b5a2b12aebbbbe1022e8f8138"
+        },
+        {
+          "id": "storm_barn",
+          "path": "tabs/2-utility-storage/06-storm_barn.json",
+          "sha": "a2217038f6460ba1b40897ddb77bfc491e3f8915"
+        },
+        {
+          "id": "seed_bag",
+          "path": "tabs/2-utility-storage/07-seed_bag.json",
+          "sha": "49e7fe555195852cc825be8f91046c5a2fc3a68b"
+        }
+      ]
+    },
+    {
+      "label": "Player-owned house",
+      "icon": "POH_TABLET_TELEPORTTOHOUSE",
+      "tabs": [
+        {
+          "id": "treasure_chest",
+          "path": "tabs/3-player-owned-house/01-treasure_chest.json",
+          "sha": "ded29714b78c8d15b2f6727c398cf6b2ad5a46f0"
+        },
+        {
+          "id": "armour_case",
+          "path": "tabs/3-player-owned-house/02-armour_case.json",
+          "sha": "70e6e46eca3686ab7714c86ceef5accb54eeecce"
+        },
+        {
+          "id": "magic_wardrobe",
+          "path": "tabs/3-player-owned-house/03-magic_wardrobe.json",
+          "sha": "63bf970bfcb877db9abeef31e334a57a86e6b5fa"
+        },
+        {
+          "id": "cape_store",
+          "path": "tabs/3-player-owned-house/04-cape_store.json",
+          "sha": "dd44b6fc0bf39f888eb875d5c4bc8cfb128f1a5a"
+        },
+        {
+          "id": "toy_box",
+          "path": "tabs/3-player-owned-house/05-toy_box.json",
+          "sha": "24fd014077a19169e9ef2488938f1adb4c58b9b0"
+        },
+        {
+          "id": "fancy_dress_box",
+          "path": "tabs/3-player-owned-house/06-fancy_dress_box.json",
+          "sha": "363ef205474c856c9fe63b8818554263605ea71b"
+        },
+        {
+          "id": "bookcase",
+          "path": "tabs/3-player-owned-house/07-bookcase.json",
+          "sha": "203dbc490528c037bf9561fece921e9118d5c640"
+        }
+      ]
+    },
+    {
+      "label": "Archaeology",
+      "icon": "ARCH_JOURNAL",
+      "tabs": [
+        {
+          "id": "workbench",
+          "path": "tabs/4-archaeology/01-workbench.json",
+          "sha": "e7fc0d9641c50965dac2f20643c8581372fd23fb"
+        },
+        {
+          "id": "material_storage",
+          "path": "tabs/4-archaeology/02-material_storage.json",
+          "sha": "d5f98f1b16286603b2a5506e2a1df95f4fa53f28"
+        }
+      ]
+    }
+  ]
+}

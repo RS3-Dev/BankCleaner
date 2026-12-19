@@ -55,9 +55,17 @@ Item slots stay in place while a category is open, so withdrawing a stack leaves
 
 Disable the older integrated `bankutils` or `bankutilities` plugin if you still have one installed.
 
+## Tab updates
+
+Bank Cleaner uses HTTP access to check GitHub when the plugin loads. It downloads the sidebar index and any tabs whose versions have changed. Requests contain only public repository paths and Git blob IDs. Bank contents and quest progress stay on your device.
+
+The first load requires a connection to GitHub. After that, Cleaner can work offline using the last complete set of cached JSON files. If the first download fails, reload the plugin to retry.
+
 ## Development
 
-The repository is the runtime: `main.lua`, `app.lua`, `plugin.json`, and supporting Lua modules in `resources/cleanup/` and `resources/data/`. No build step is needed.
+Edit the nested JSON files under [tabs](tabs/) to change the sidebar and item lists. See [Updating tabs](CONTRIBUTING.md#updating-tabs) for the publishing workflow.
+
+The repository is the runtime: `main.lua`, `app.lua`, `plugin.json`, and supporting Lua modules in `resources/cleanup/`. No build step is needed.
 
 Lua tests and their helpers live in `tests/`. See [test instructions](tests/README.md).
 

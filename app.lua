@@ -1,5 +1,6 @@
 -- Show Bank Cleaner's pages and Cleanup column through Bank Core's API
 
+local Updates = require("resources/cleanup/updates")
 local Categories = require("resources/cleanup/categories")
 local Pages = require("resources/cleanup/pages")
 local Sidebar = require("resources/cleanup/sidebar")
@@ -58,7 +59,8 @@ function App.new()
         -- This plugin's Bank Core extension
         ext = nil,
         -- The category the player chose, whose page was last set
-        category = Categories.DEFINITIONS[1].id,
+        category = nil,
+        tabStatus = "Loading tabs...",
         -- A summary of the page last set
         publishedPage = nil,
         -- Keep the open page's slots fixed once its initial scan finishes
@@ -87,7 +89,7 @@ function App.new()
                     self.pageFrozen = false
                     self:Publish()
                 end)
-            self.sidebar:SetStatus(self.status)
+            self.sidebar:SetStatus(self.tabStatus or self.status)
             -- Opening Cleanup rereads quest progress; the rows are drawn once the bank is read
             self.categories:Forget()
             self.foldersSignature = nil
@@ -109,6 +111,26 @@ end
 function App:Start()
     if self.shutDown or self.started then return end
     self.started = true
+    self.updates = Updates.Start(function(data)
+        self.tabStatus = nil
+        if self.sidebar then self.sidebar:SetStatus(self.status) end
+        local snapshot = self.categories.snapshot
+        Categories.Install(data)
+        Sidebar.SetIcons(data.icons)
+        self.categories = Categories.new()
+        if snapshot then self.categories:Observe(snapshot) end
+        if not Categories.Definition(self.category) then
+            self.category = Categories.DEFINITIONS[1].id
+        end
+        self.collapsed = loadCollapsed()
+        self.publishedPage, self.foldersSignature, self.pageFrozen = nil, nil, false
+        self:Publish()
+        self:Follow()
+    end, function()
+        if self.category then return end
+        self.tabStatus = "Tabs unavailable. Reload to retry."
+        if self.sidebar then self.sidebar:SetStatus(self.tabStatus) end
+    end)
     self:Connect()
 end
 
@@ -124,6 +146,7 @@ end
 
 -- Build the chosen page, keeping its slots fixed after the initial scan
 function App:SetPage(members)
+    if not self.category then return false, "loading" end
     if self.pageFrozen and self:ShownCategory() ~= nil then return true end
     members = members or self.categories:Members(self.search)
     local page = Pages.Page(Categories.Definition(self.category), members[self.category],
@@ -206,7 +229,7 @@ end
 function App:ShowStatus(text)
     if self.status == text then return end
     self.status = text
-    if self.sidebar ~= nil then self.sidebar:SetStatus(text) end
+    if self.sidebar ~= nil then self.sidebar:SetStatus(self.tabStatus or text) end
 end
 
 -- Drop our page when native controls restrict the bank; recovery waits for a click.
@@ -302,7 +325,7 @@ end
 
 -- Keep scanning while items are left and the categories are in view
 function App:Follow()
-    if self.ext ~= nil and self.bankBlocked == nil and self:IsWatching() and self.categories:IsScanning() then
+    if self.category and self.ext ~= nil and self.bankBlocked == nil and self:IsWatching() and self.categories:IsScanning() then
         self:StartScan()
     else
         self:StopScan()
@@ -335,6 +358,7 @@ end
 function App:Shutdown()
     if self.shutDown then return end
     self.shutDown = true
+    if self.updates then self.updates:Cancel() end
     pcall(function() self:Disconnect() end)
 end
 

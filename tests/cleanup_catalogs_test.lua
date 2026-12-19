@@ -4,14 +4,15 @@ id = require("tests/support/catalog_ids")
 -- Check the generated storage catalogs against known wiki items
 -- Regression fixtures for the RuneScape Wiki catalogs
 
-local StorageChest = require("resources/data/storage_chest_objects")
-local Diango = require("resources/data/diango_objects")
-local StormBarn = require("resources/data/storm_barn_objects")
-local Workbench = require("resources/data/workbench_artefact_objects")
-local Materials = require("resources/data/material_storage_objects")
-local Seeds = require("resources/data/seed_bag_objects")
-local ObjectQuests = require("resources/data/object_quests")
 local Categories = require("resources/cleanup/categories")
+Categories.Install(require("tests/support/tab_cache").load())
+local StorageChest = Categories.Definition("storage_chest").objects
+local Diango = Categories.Definition("diango")
+local StormBarn = Categories.Definition("storm_barn")
+local Workbench = Categories.Definition("workbench").objects
+local Materials = Categories.Definition("material_storage").objects
+local Seeds = Categories.Definition("seed_bag").objects
+local ObjectQuests = Categories.Definition("quest_items").objects
 
 local EGG = 1944
 
@@ -20,14 +21,6 @@ local function count(values)
     local total = 0
     for _ in pairs(values) do total = total + 1 end
     return total
-end
-
--- Read a catalog's source text
-local function source(name)
-    local file = assert(io.open("resources/data/" .. name .. ".lua", "rb"))
-    local text = file:read("a")
-    file:close()
-    return text
 end
 
 -- Storage Chest: reclaimable items with the quests that must be finished
@@ -83,24 +76,10 @@ assert(count(StormBarn.objects) == 102)
 assert(StormBarn.objects[43595] == "manor" and StormBarn.objects[43714] == "manor")
 assert(StormBarn.objects[48784] == "anachronia" and StormBarn.objects[48800] == "anachronia")
 assert(StormBarn.objects[43589] == nil and StormBarn.objects[EGG] == nil)
-local barnText = source("storm_barn_objects")
-assert(not string.find(barnText, "unchecked", 1, true) and not string.find(barnText, "tutorial", 1, true))
-
 -- Workbench: damaged artefacts only, Moonrise's included
 assert(count(Workbench) == 235 and Workbench[61715] and Workbench[49921])
-for line in string.gmatch(source("workbench_artefact_objects"), "[^\n]+") do
-    if string.match(line, "^%s+%[%d+%]") then assert(string.find(line, "(damaged)", 1, true), line) end
-end
-
 -- Material storage: the main table, not the tutorial-only materials
 assert(count(Materials) == 45 and Materials[49460] and Materials[61707] and Materials[EGG] == nil)
-local materialsText = source("material_storage_objects")
-assert(not string.find(materialsText, "Imperial iron", 1, true) and not string.find(materialsText, "Purpleheart", 1, true))
-
--- Sectioned categories take their sections from the catalogs
-assert(Categories.Definition("diango").sections == Diango.sections)
-assert(Categories.Definition("storm_barn").sections == StormBarn.sections)
-
 -- Seed Bag: every seed column, including acorns, spores, Habitat and Arc seeds
 assert(count(Seeds) == 136, count(Seeds))
 for _, objectID in ipairs({ 5318, 5295, 5288, 5312, 5317, 5282, 6311, 19902, 38658, 48770, 58976, 64308, 64309 }) do

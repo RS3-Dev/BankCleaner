@@ -1,8 +1,12 @@
 -- Draw the Cleanup column's folder and category rows
 
-local Icons = require("resources/data/sidebar_icons")
+local Icons = { folders = {}, categories = {} }
 
 local Sidebar = {}
+
+function Sidebar.SetIcons(icons)
+    Icons = icons
+end
 Sidebar.__index = Sidebar
 
 local CONTENT_X = 8

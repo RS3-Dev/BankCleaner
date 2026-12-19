@@ -7,6 +7,9 @@ local Categories = require("resources/cleanup/categories")
 local Pages = require("resources/cleanup/pages")
 local Sidebar = require("resources/cleanup/sidebar")
 
+local data = require("tests/support/tab_cache").load()
+Categories.Install(data)
+Sidebar.SetIcons(data.icons)
 local metal = Categories.Definition("metal_bank")
 local focus = Categories.Definition("focus_storage")
 

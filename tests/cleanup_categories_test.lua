@@ -22,30 +22,35 @@ config = {
 local Categories = require("resources/cleanup/categories")
 
 local CATALOGS = {
-    objectQuests = { [100] = { 1 }, [101] = { 1, 2 }, [103] = { 1, 3 }, [105] = { 4 }, [106] = {} },
-    metalBankObjects = { [102] = true },
-    treasureChestObjects = { [101] = true },
-    clueCarrierObjects = { [103] = true },
-    armourCaseObjects = { [102] = true },
-    magicWardrobeObjects = { [100] = true },
-    capeStoreObjects = { [101] = true },
-    toolLeprechaunObjects = { [102] = true },
-    toyBoxObjects = { [103] = true },
-    fancyDressBoxObjects = { [100] = true },
-    bookcaseObjects = { [101] = true },
-    focusRecommendedObjects = { [102] = true },
-    focusOptionalObjects = { [103] = true },
-    stoneSpiritObjects = { [100] = true },
-    woodSpiritObjects = { [101] = true },
+    quest_items = { [100] = { 1 }, [101] = { 1, 2 }, [103] = { 1, 3 }, [105] = { 4 }, [106] = {} },
+    metal_bank = { [102] = true },
+    treasure_chest = { [101] = true },
+    clue_carrier = { [103] = true },
+    armour_case = { [102] = true },
+    magic_wardrobe = { [100] = true },
+    cape_store = { [101] = true },
+    tool_leprechaun = { [102] = true },
+    toy_box = { [103] = true },
+    fancy_dress_box = { [100] = true },
+    bookcase = { [101] = true },
+    focus_storage = { [102] = "recommended", [103] = "optional" },
+    spirits = { [100] = "stone", [101] = "wood" },
     -- 103 is a chest item and a quest item; 107 is only in the chest; 108's quest is unfinished
     -- 109 has no quest to confirm, 114 needs no quest, and 101 is a quest item whose quest 2 is unfinished
-    storageChestObjects = { [103] = { 1, 3 }, [107] = { 1 }, [108] = { 2 }, [109] = {}, [114] = true },
-    diangoObjects = { sections = {}, objects = { [104] = "s02", [110] = "s01" } },
-    stormBarnObjects = { sections = {}, objects = { [111] = "anachronia" } },
-    workbenchArtefactObjects = { [112] = true },
-    materialStorageObjects = { [113] = true },
-    seedBagObjects = { [103] = true },
+    storage_chest = { [103] = { 1, 3 }, [107] = { 1 }, [108] = { 2 }, [109] = {}, [114] = true },
+    diango = { [104] = "s02", [110] = "s01" },
+    storm_barn = { [111] = "anachronia" },
+    workbench = { [112] = true },
+    material_storage = { [113] = true },
+    seed_bag = { [103] = true },
 }
+
+local data = require("tests/support/tab_cache").load()
+for _, definition in ipairs(data.definitions) do
+    definition.objects = assert(CATALOGS[definition.id])
+end
+data.quest_items, data.storage_chest = CATALOGS.quest_items, CATALOGS.storage_chest
+Categories.Install(data)
 
 -- Build a snapshot from { objectID, quantity } pairs, as GetBankItems returns it
 local function snapshot(specs)
@@ -70,14 +75,24 @@ for index, definition in ipairs(Categories.DEFINITIONS) do
     assert(string.match(definition.id, "^[%w][%w_]*$"), definition.id)
 end
 assert(table.concat(labels, ";") == table.concat({
-    "quest_items=Quest Items@Review", "metal_bank=Metal Bank@Utility storage",
-    "treasure_chest=Treasure Chest@Player-owned house", "clue_carrier=Clue Carrier@Utility storage",
-    "armour_case=Armour Case@Player-owned house", "magic_wardrobe=Magic Wardrobe@Player-owned house",
-    "cape_store=Cape Store@Player-owned house", "tool_leprechaun=Tool Leprechaun@Utility storage",
-    "toy_box=Toy Box@Player-owned house", "fancy_dress_box=Fancy Dress Box@Player-owned house",
-    "bookcase=Bookcase@Player-owned house", "focus_storage=Focus Storage@Utility storage",
-    "spirits=Spirits@Utility storage", "storage_chest=Storage Chest@Review", "diango=Diango Reclaimable@Review",
-    "storm_barn=Storm Barn@Utility storage", "seed_bag=Seed Bag@Utility storage", "workbench=Archaeologist's Workbench@Archaeology",
+    "quest_items=Quest Items@Review",
+    "storage_chest=Storage Chest@Review",
+    "diango=Diango Reclaimable@Review",
+    "metal_bank=Metal Bank@Utility storage",
+    "clue_carrier=Clue Carrier@Utility storage",
+    "tool_leprechaun=Tool Leprechaun@Utility storage",
+    "focus_storage=Focus Storage@Utility storage",
+    "spirits=Spirits@Utility storage",
+    "storm_barn=Storm Barn@Utility storage",
+    "seed_bag=Seed Bag@Utility storage",
+    "treasure_chest=Treasure Chest@Player-owned house",
+    "armour_case=Armour Case@Player-owned house",
+    "magic_wardrobe=Magic Wardrobe@Player-owned house",
+    "cape_store=Cape Store@Player-owned house",
+    "toy_box=Toy Box@Player-owned house",
+    "fancy_dress_box=Fancy Dress Box@Player-owned house",
+    "bookcase=Bookcase@Player-owned house",
+    "workbench=Archaeologist's Workbench@Archaeology",
     "material_storage=Material Storage@Archaeology" }, ";"), table.concat(labels, ";"))
 -- Every category's group is a folder
 local groups = {}
@@ -85,7 +100,7 @@ for _, group in ipairs(Categories.GROUPS) do groups[group] = true end
 for _, definition in ipairs(Categories.DEFINITIONS) do assert(groups[definition.group], definition.id) end
 assert(#Categories.GROUPS == 4 and Categories.GROUPS[4] == "Archaeology")
 
-local cleanup = Categories.new(CATALOGS)
+local cleanup = Categories.new()
 -- Nothing observed: nothing to scan and no members
 assert(not cleanup:IsScanning() and not cleanup:HasSnapshot() and not cleanup:HasScanned())
 assert(cleanup:Step() == true)
@@ -124,7 +139,7 @@ assert(chest.sections[1].id == "non_reclaimable" and chest.sections[2].id == "re
 
 -- Storage Chest: finished quest items the chest does not list are non-reclaimable
 -- Chest items need their own quests finished, or none when marked so; unfinished or unknown quests stay out
-local storage = Categories.new(CATALOGS)
+local storage = Categories.new()
 storage:Observe(snapshot({ { 100, 1 }, { 101, 1 }, { 103, 1 }, { 107, 2 }, { 108, 1 }, { 109, 1 }, { 114, 1 }, { 107, 0 } }))
 storage:Step()
 members = storage:Members()
@@ -160,7 +175,7 @@ assert(cleanup:Step() == true)
 assert(listed(cleanup:Members(), "quest_items") == "")
 local saved = config
 config = nil
-local closed = Categories.new(CATALOGS)
+local closed = Categories.new()
 closed:Observe(snapshot({ { 100, 1 } }))
 closed:Step()
 assert(listed(closed:Members(), "quest_items") == "" and listed(closed:Members(), "magic_wardrobe") == "100")
@@ -171,10 +186,11 @@ config = saved
 local counted = {}
 local calls = 0
 for objectID = 1000, 1059 do counted[objectID] = true end
-local batched = Categories.new({ metalBankObjects = setmetatable({}, { __index = function(_, objectID)
+local batched = Categories.new()
+Categories.Definition("metal_bank").objects = setmetatable({}, { __index = function(_, objectID)
     if counted[objectID] then calls = calls + 1 end
     return objectID == 1001 or nil
-end }) })
+end })
 local specs = {}
 for objectID = 1000, 1059 do specs[#specs + 1] = { objectID, 1 } end
 batched:Observe(snapshot(specs))

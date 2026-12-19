@@ -1,0 +1,47 @@
+{
+  "id": "spirits",
+  "label": "Spirits",
+  "icon": "MINING_OREBOX_RUNE",
+  "sections": [
+    {
+      "label": "Stone Spirits (ore box)",
+      "id": "stone"
+    },
+    {
+      "label": "Wood Spirits (wood box)",
+      "id": "wood"
+    }
+  ],
+  "items": {
+    "MINING_STONE_SPIRIT_ADAMANTITE": "stone",
+    "MINING_STONE_SPIRIT_BANITE": "stone",
+    "MINING_STONE_SPIRIT_COAL": "stone",
+    "MINING_STONE_SPIRIT_COPPER": "stone",
+    "MINING_STONE_SPIRIT_DARK_ANIMICA": "stone",
+    "MINING_STONE_SPIRIT_DRAKOLITH": "stone",
+    "MINING_STONE_SPIRIT_GOLD": "stone",
+    "MINING_STONE_SPIRIT_IRON": "stone",
+    "MINING_STONE_SPIRIT_LIGHT_ANIMICA": "stone",
+    "MINING_STONE_SPIRIT_LUMINITE": "stone",
+    "MINING_STONE_SPIRIT_MITHRIL": "stone",
+    "MINING_STONE_SPIRIT_NECRITE": "stone",
+    "MINING_STONE_SPIRIT_ORICHALCITE": "stone",
+    "MINING_STONE_SPIRIT_PHASMATITE": "stone",
+    "MINING_STONE_SPIRIT_PLATINUM": "stone",
+    "MINING_STONE_SPIRIT_PRIMAL": "stone",
+    "MINING_STONE_SPIRIT_RUNITE": "stone",
+    "MINING_STONE_SPIRIT_SILVER": "stone",
+    "MINING_STONE_SPIRIT_TIN": "stone",
+    "WOODCUTTING_WOOD_SPIRIT_ACADIA": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_BASIC": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_ELDER": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_ETERNAL": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_MAGIC": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_MAHOGANY": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_MAPLE": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_OAK": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_TEAK": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_WILLOW": "wood",
+    "WOODCUTTING_WOOD_SPIRIT_YEW": "wood"
+  }
+}

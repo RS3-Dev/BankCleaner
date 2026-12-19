@@ -22,3 +22,38 @@ other storage or review for reclaiming. Shared bank integration belongs in Bank 
   Update the docs or examples when their behavior changes.
 
 Contributions use the project's [BSD-2-Clause license](LICENSE).
+
+## Updating tabs
+
+Edit the JSON under `tabs/`. Each numbered directory is a sidebar folder.
+Its `folder.json` sets the label and icon. Other JSON files in that directory
+each define one tab. Folder and file names sort alphabetically, so use numeric
+prefixes to control order. Keep tab IDs stable when moving or renaming tabs.
+
+For a simple tab, copy this shape and use names from the game's `id.Obj` table.
+
+```json
+{
+  "id": "ores",
+  "label": "Ores",
+  "icon": "TIN_ORE",
+  "items": ["TIN_ORE", "COPPER_ORE"]
+}
+```
+
+For sections, follow [Spirits](tabs/2-utility-storage/05-spirits.json).
+List the sections in display order and map each object name to a section ID.
+The two quest rules use lists of `id.Quest` names. Storage Chest also accepts
+`true` for an item with no quest requirement and depends on Quest Items.
+New rule types require a plugin release. The runtime ZIP includes no catalogs.
+The plugin stores the last complete JSON download in PersistentDB.
+
+Run `python tools/manifest.py` and `lua5.4 tests/tabs_test.lua` from the root
+to preview and validate changes. Check new config names in-game. CI validates
+the data structure and cannot verify names against the live game.
+
+The [workflow](.github/workflows/tabs.yml) validates pull requests and commits
+`tabs/manifest.json` on main. It needs permission to push to main. Each tab's
+version is its Git blob SHA. Folder details and tab order live in the index,
+so reordering files alone requires no new blob downloads. Avoid editing the
+index by hand. To roll back a tab, revert its JSON and let the workflow run.

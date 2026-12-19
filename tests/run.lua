@@ -1,8 +1,8 @@
 -- Run each test in its own Lua process to isolate fake host globals.
 local interpreter = arg[-1] or "lua54"
 local tests = {
-    "runtime_layout", "cleanup_categories", "cleanup_catalogs", "cleanup_pages",
-    "cleanup_app", "cleanup_sidebar", "bank_state", "plugin_reload",
+    "runtime_layout", "tabs", "cleanup_categories", "cleanup_catalogs", "cleanup_pages",
+    "first_load", "cleanup_app", "cleanup_sidebar", "bank_state", "plugin_reload",
 }
 local failures = 0
 for _, name in ipairs(tests) do
